@@ -1,0 +1,249 @@
+# Non-Logical Alignment & Pre-Prune Signature Annotations (sweet-mls-aio-coastal-sds)
+
+@prefix ns001: <http://sweetontology.net/humanResearch/> .
+@prefix ns002: <http://sweetontology.net/matrEquipment/> .
+@prefix ns003: <http://sweetontology.net/matrFacility/> .
+@prefix ns004: <http://sweetontology.net/matrInstrument/> .
+@prefix ns005: <http://sweetontology.net/phenSolid/> .
+@prefix ns006: <http://sweetontology.net/phenWave/> .
+@prefix ns007: <http://sweetontology.net/prop/> .
+@prefix ns008: <http://sweetontology.net/propDifference/> .
+@prefix ns009: <http://sweetontology.net/propIndex/> .
+@prefix ns010: <http://sweetontology.net/propPressure/> .
+@prefix ns011: <http://sweetontology.net/propSpaceDistance/> .
+@prefix ns012: <http://sweetontology.net/reprDataProduct/> .
+@prefix ns013: <http://sweetontology.net/reprMathGraph/> .
+@prefix ns014: <http://sweetontology.net/reprMathOperation/> .
+@prefix ns015: <http://sweetontology.net/reprMathSolution/> .
+@prefix ns016: <http://sweetontology.net/reprSciComponent/> .
+@prefix ns017: <http://www.w3.org/ns/mls#> .
+@prefix ns018: <https://ontoupagus.example.org/ontologies/coastal-sds#> .
+@prefix ns019: <https://w3id.org/aio/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+
+ns008:Deviation rdfs:seeAlso ns014:Difference .
+
+ns010:Pressure rdfs:seeAlso ns014:Ratio .
+
+rdfs:seeAlso a owl:AnnotationProperty .
+
+skos:altLabel a owl:AnnotationProperty .
+
+skos:closeMatch a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+skos:prefLabel a owl:AnnotationProperty .
+
+ns018:ActiveContourModel skos:closeMatch ns017:Model .
+
+ns018:AirborneLidarSensor skos:closeMatch ns004:LIDAR .
+
+ns018:AutomatedWaterExtractionIndex skos:closeMatch ns009:Index .
+
+ns018:AverageEuclideanDistance skos:closeMatch ns011:Distance .
+
+ns018:BackpackMobileMappingSystem skos:closeMatch ns003:Platform .
+
+ns018:BeachFaceSlope skos:closeMatch ns007:PhysicalProperty .
+
+ns018:BeachSystemSectorization skos:closeMatch ns017:Process .
+
+ns018:BufferOverlayMethod skos:closeMatch ns017:Algorithm .
+
+ns018:CannyEdgeDetection skos:closeMatch ns017:Algorithm .
+
+ns018:CoastalAnalystSystemFromSpaceImageryEngine skos:closeMatch ns017:Implementation .
+
+ns018:CoastalErosion skos:closeMatch ns005:Erosion .
+
+ns018:CoastlineSceneKnowledgeGraph skos:closeMatch ns013:Graph .
+
+ns018:CoastsatPythonToolkit skos:closeMatch ns017:Implementation .
+
+ns018:CoastsegPythonToolkit skos:closeMatch ns017:Implementation .
+
+ns018:ConstantFalseAlarmRateAlgorithm skos:closeMatch ns017:Algorithm .
+
+ns018:ConvolutionalNeuralNetwork skos:closeMatch ns019:DeepConvolutionalNetwork .
+
+ns018:DeepsaNet skos:closeMatch ns019:DeepConvolutionalNetwork .
+
+ns018:DiceSimilarityCoefficient skos:closeMatch ns007:Metric .
+
+ns018:DigitalElevationModel skos:closeMatch ns017:Model .
+
+ns018:DigitalShorelineAnalysisSystem skos:closeMatch ns017:Implementation .
+
+ns018:DigitalTerrainModel skos:closeMatch ns017:Model .
+
+ns018:DigitizedShoreline skos:closeMatch ns017:Dataset .
+
+ns018:DirectDifferenceWaterIndex skos:closeMatch ns009:Index .
+
+ns018:DistanceRegularizedLevelSetEvolutionAlgorithm skos:closeMatch ns017:Algorithm .
+
+ns018:DroneMapping skos:closeMatch ns017:Algorithm .
+
+ns018:EarthObservationSatellite skos:closeMatch ns002:Satellite .
+
+ns018:EndPointRate skos:closeMatch ns007:Metric .
+
+ns018:F1Score skos:closeMatch ns007:Metric .
+
+ns018:Fes2014GlobalOceanTideModel skos:closeMatch ns017:Model .
+
+ns018:GaussianSmoothingFilter skos:closeMatch ns017:Algorithm .
+
+ns018:GlobalPositioningSystemSensor skos:closeMatch ns004:GlobalPositioningSystem .
+
+ns018:HeadlandSedimentBypassing skos:closeMatch ns006:WavePhenomena .
+
+ns018:HedUnet skos:closeMatch ns017:Algorithm .
+
+ns018:HierarchicalClusteringAlgorithm skos:closeMatch ns019:HierarchicalClustering .
+
+ns018:HightideSdsShorelineAlgorithm skos:closeMatch ns017:Algorithm .
+
+ns018:HovmollerDiagram skos:closeMatch ns017:Dataset .
+
+ns018:HyperspectralSatelliteImage skos:closeMatch ns012:Image .
+
+ns018:IntersectionOverUnion skos:closeMatch ns007:Metric .
+
+ns018:IterativeSelfOrganizingDataAnalysisAlgorithm skos:closeMatch ns017:Algorithm .
+
+ns018:JNetDynamicAlgorithm skos:closeMatch ns017:Algorithm .
+
+ns018:KalmanFilter skos:closeMatch ns015:Algorithm .
+
+ns018:LaenetMultiTaskConvolutionalNetwork skos:closeMatch ns019:Network .
+
+ns018:LeeSpeckleFilter skos:closeMatch ns015:Algorithm .
+
+ns018:LevelSetMethod skos:closeMatch ns017:Algorithm .
+
+ns018:LidarSensor skos:closeMatch ns004:LIDAR .
+
+ns018:LinearRegressionRate skos:closeMatch ns007:Measure .
+
+ns018:MarchingSquaresAlgorithm skos:closeMatch ns017:Algorithm .
+
+ns018:MathematicalMorphologicalOperation skos:closeMatch ns017:Algorithm .
+
+ns018:Matlab skos:closeMatch ns016:Environment .
+
+ns018:MedianFilter skos:closeMatch ns015:Algorithm .
+
+ns018:ModifiedNormalizedDifferenceWaterIndex skos:closeMatch ns009:Index .
+
+ns018:MultilayerPerceptron skos:closeMatch ns019:Perceptron .
+
+ns018:NetShorelineMovement skos:closeMatch ns007:Metric .
+
+ns018:NormalizedDifferenceWaterIndex skos:closeMatch ns009:Index .
+
+ns018:OpticalSatelliteImage skos:closeMatch ns012:Image .
+
+ns018:OrthomosaicImage skos:closeMatch ns012:Image .
+
+ns018:OtsuThresholdingAlgorithm skos:closeMatch ns017:Algorithm .
+
+ns018:Pix4dMapper skos:closeMatch ns017:Implementation .
+
+ns018:PlanetscopeSatellite skos:closeMatch ns002:Satellite .
+
+ns018:ProbabilityDensityFunctionThresholding skos:closeMatch ns017:Algorithm .
+
+ns018:PytmdPythonLibrary skos:closeMatch ns017:Implementation .
+
+ns018:RealTimeKinematicDifferentialGpsSensor skos:closeMatch ns004:GPS .
+
+ns018:RealTimeKinematicGlobalNavigationSatelliteSystem skos:closeMatch ns004:Sensor .
+
+ns018:RootMeanSquareError skos:closeMatch ns007:Error .
+
+ns018:SatelliteDerivedShoreline skos:closeMatch ns017:Dataset .
+
+ns018:SatelliteDerivedWaterline skos:closeMatch ns017:Dataset .
+
+ns018:SatelliteMultispectralSensor skos:closeMatch ns004:Sensor .
+
+ns018:SauvolaLocalThresholdingAlgorithm skos:closeMatch ns017:Algorithm .
+
+ns018:SegmentationZooModel skos:closeMatch ns017:Model .
+
+ns018:SemanticSegmentation skos:closeMatch ns017:Algorithm .
+
+ns018:Sentinel2Satellite skos:closeMatch ns002:Satellite .
+
+ns018:Sentinel2WaterEdgesDataset skos:closeMatch ns017:Dataset .
+
+ns018:ShorelineCoastalEnvelope skos:closeMatch ns007:Metric .
+
+ns018:ShorelineDetection skos:closeMatch ns017:Process .
+
+ns018:ShorelineDigitization skos:closeMatch ns017:Process .
+
+ns018:ShorelineOutputArtifact skos:closeMatch ns017:Dataset .
+
+ns018:ShorelinePositionTimeSeries skos:closeMatch ns017:Dataset .
+
+ns018:ShorelinemonitorCloudWorkflow skos:closeMatch ns017:Implementation .
+
+ns018:ShorexShorelineExtractionSoftware skos:closeMatch ns017:Software .
+
+ns018:Spot6MultispectralImage skos:closeMatch ns012:Image .
+
+ns018:SubPixelImageCoregistration skos:closeMatch ns017:Algorithm .
+
+ns018:SyntheticApertureRadar skos:closeMatch ns004:Radar .
+
+ns018:SyntheticApertureRadarImage skos:closeMatch ns012:Image .
+
+ns018:SyntheticApertureRadarSensor skos:closeMatch ns004:Radar .
+
+ns018:TidalCorrection skos:closeMatch ns001:Correction .
+
+ns018:TimeSeriesValidation skos:closeMatch ns001:Validation .
+
+ns018:TransectIntersection skos:closeMatch ns017:Process .
+
+ns018:UNet skos:closeMatch ns017:Algorithm .
+
+ns018:UNet3 skos:closeMatch ns017:Algorithm .
+
+ns018:UnmannedAerialVehicle skos:closeMatch ns002:Vehicle .
+
+ns018:UnmannedAerialVehiclePlatform skos:closeMatch ns003:Platform .
+
+ns018:WNetSegmentationArchitecture skos:closeMatch ns017:Algorithm .
+
+ns018:WaterlineDetectionAlgorithm skos:closeMatch ns017:Algorithm .
+
+ns018:Waternet skos:closeMatch ns017:Algorithm .
+
+ns018:WatershedSegmentation skos:closeMatch ns017:Algorithm .
+
+ns018:WaveRunup skos:closeMatch ns006:WavePhenomena .
+
+ns018:WaveSetup skos:closeMatch ns006:WavePhenomena .
+
+ns018:WaveSetupCorrection skos:closeMatch ns001:Correction .
+
+ns018:WeightedLinearRegressionRate skos:closeMatch ns007:Metric .
+
+ns019:Bias skos:closeMatch ns017:DataCharacteristic .
+
+ns019:Model skos:closeMatch ns017:Model .
+
+ns019:Preprocessing skos:closeMatch ns017:Process .
+
+ns019:Network skos:closeMatch ns017:Algorithm .
+
+ns004:Sensor rdfs:seeAlso sosa:Sensor .

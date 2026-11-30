@@ -1,0 +1,32 @@
+all_gates_passed: true
+datatype_properties_with_domain_and_range: 1
+horizontal_ontology_name: horizontal_core
+input_source_hashes:
+  aio:
+  - - reference-ontologies/aio-full.owl
+    - 1733b27c8eed0ae3964fc12cf0fa5a5ab61c02301c791573fb717b68c017c5ff
+  mlschema:
+  - - reference-ontologies/MLSchema.ttl
+    - 5eb9572cde53e362f74113b9292f07a9d9ad115d811341489fa00dba4dd0f35e
+  sweet:
+  - - reference-ontologies/sweetAll.ttl
+    - 7867a218838c8e432bcba002dbb98ea8c73df013f5a905e28f89daaf3226d913
+object_properties_with_domain_and_range: 28
+output_file_hashes:
+  alignments.ttl: e48c56e5595abdaae4990f96dba300dbb28000b6ff405bde1015e9a8657549de
+  auto_alignment_ledger.json: 8c11b812e49c18ff35af4251ed7e6c5a4d600cf8a431decae67ad824a0b71f0d
+  auto_alignment_ledger.md: 04c7a66b4dc81aa46c50b06eb14943c3c7cdae0f9fdff898b315fc47ba87fcee
+  horizontal_core.ttl: 8224e714300e5aaa23697080d755e33338705cdb8f7ddecf6d6526f9e6d1aac1
+  lexicon.ttl: 16ccb5629c53c3438575b43b189f44f905c66cc1038f6db62f738941425f55d0
+  merged_ontology.owl: ea44dfd1e737d7e9d5bad5ee869a1547a546c93db57b6e3ae62fd41d38f67720
+  merged_ontology.ttl: aa84c41da339501e17e6cafcdb6674e548a0f5f0d2259e747c796db1117291e6
+profile_path: profiles/sweet_mls_aio_auto.yaml
+profile_sha256: e4f621ea6fbb428b2c4e3712e7550b3019e7c08c2c2addede50d39f34e20c446
+project_name: sweet-mls-aio-auto
+reasoner_consistent: true
+total_classes: 500
+total_datatype_properties: 1
+total_object_properties: 28
+total_triples: 3605
+version: 2.0.0
+vertical_ontology_name: merged_ontology

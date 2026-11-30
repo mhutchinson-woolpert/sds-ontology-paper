@@ -1,0 +1,79 @@
+# Horizontal Ontology 'horizontal_core' (sweet-mls-aio-auto v2.0.0)
+
+@prefix ns001: <http://sweetontology.net/human/> .
+@prefix ns002: <http://sweetontology.net/matr/> .
+@prefix ns003: <http://sweetontology.net/phen/> .
+@prefix ns004: <http://sweetontology.net/proc/> .
+@prefix ns005: <http://sweetontology.net/prop/> .
+@prefix ns006: <http://sweetontology.net/realm/> .
+@prefix ns007: <http://sweetontology.net/repr/> .
+@prefix ns008: <http://sweetontology.net/state/> .
+@prefix ns009: <https://ontoupagus.example.org/ontologies/sweet-mls-aio/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+ns002:Substance a owl:Class ;
+    rdfs:label "substance"@en ;
+    owl:disjointWith ns001:HumanActivity,
+        ns003:Phenomena,
+        ns004:Process ;
+    skos:definition "A distinct form of physical or chemical matter having uniform or characteristic composition."@en ;
+    skos:prefLabel "substance"@en .
+
+ns005:Property a owl:Class ;
+    rdfs:label "property"@en ;
+    owl:disjointWith ns001:HumanActivity,
+        ns003:Phenomena,
+        ns004:Process ;
+    skos:definition "An inherent or observable physical, mathematical, or informational attribute belonging to an entity."@en ;
+    skos:prefLabel "property"@en .
+
+ns006:Realm a owl:Class ;
+    rdfs:label "realm"@en ;
+    owl:disjointWith ns001:HumanActivity,
+        ns003:Phenomena,
+        ns004:Process ;
+    skos:definition "A major spatial, environmental, or planetary domain within which physical entities and processes occur."@en ;
+    skos:prefLabel "realm"@en .
+
+ns007:Representation a owl:Class ;
+    rdfs:label "representation"@en ;
+    owl:disjointWith ns001:HumanActivity,
+        ns003:Phenomena,
+        ns004:Process ;
+    skos:definition "An informational, mathematical, or symbolic encoding that stands for data, structure, or knowledge."@en ;
+    skos:prefLabel "representation"@en .
+
+ns008:State a owl:Class ;
+    rdfs:label "state"@en ;
+    owl:disjointWith ns001:HumanActivity,
+        ns003:Phenomena,
+        ns004:Process ;
+    skos:definition "A specific condition, phase, or configuration of a physical or computational system at a given time."@en ;
+    skos:prefLabel "state"@en .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:prefLabel a owl:AnnotationProperty .
+
+ns009:horizontal-core a owl:Ontology ;
+    rdfs:label "horizontal_core"@en ;
+    owl:versionInfo "2.0.0"@en ;
+    skos:definition "Automated Tier 0 Horizontal Anchor Core 'horizontal_core' for sweet-mls-aio-auto."@en ;
+    skos:prefLabel "horizontal_core"@en .
+
+ns001:HumanActivity a owl:Class ;
+    rdfs:label "human activity"@en ;
+    skos:definition "An intentional operational, observational, or management action performed by human agents."@en ;
+    skos:prefLabel "human activity"@en .
+
+ns003:Phenomena a owl:Class ;
+    rdfs:label "phenomena"@en ;
+    skos:definition "Observable physical, atmospheric, hydrological, or geological events or occurrences unfolding in nature."@en ;
+    skos:prefLabel "phenomena"@en .
+
+ns004:Process a owl:Class ;
+    rdfs:label "process"@en ;
+    skos:definition "A naturally occurring or computationally executed sequence of events, actions, or transformations unfolding over time."@en ;
+    skos:prefLabel "process"@en .

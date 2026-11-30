@@ -1,0 +1,27 @@
+# Non-Logical Alignment & Pre-Prune Signature Annotations (sweet-mls-aio-auto)
+
+@prefix ns001: <http://www.w3.org/ns/mls#> .
+@prefix ns002: <https://w3id.org/aio/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+rdfs:seeAlso a owl:AnnotationProperty .
+
+skos:altLabel a owl:AnnotationProperty .
+
+skos:closeMatch a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+skos:prefLabel a owl:AnnotationProperty .
+
+ns002:Bias skos:closeMatch ns001:DataCharacteristic .
+
+ns002:Model skos:closeMatch ns001:Model .
+
+ns002:Network skos:closeMatch ns001:Algorithm .
+
+ns002:Preprocessing skos:closeMatch ns001:Process .

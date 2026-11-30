@@ -1,0 +1,2179 @@
+# Surface Variant & Acronym Lexicon (sweet-mls-aio-coastal-sds)
+
+@prefix ns001: <http://sweetontology.net/human/> .
+@prefix ns002: <http://sweetontology.net/humanResearch/> .
+@prefix ns003: <http://sweetontology.net/matr/> .
+@prefix ns004: <http://sweetontology.net/matrEquipment/> .
+@prefix ns005: <http://sweetontology.net/matrFacility/> .
+@prefix ns006: <http://sweetontology.net/matrInstrument/> .
+@prefix ns007: <http://sweetontology.net/matrSediment/> .
+@prefix ns008: <http://sweetontology.net/phen/> .
+@prefix ns009: <http://sweetontology.net/phenAtmo/> .
+@prefix ns010: <http://sweetontology.net/phenAtmoCloud/> .
+@prefix ns011: <http://sweetontology.net/phenCycle/> .
+@prefix ns012: <http://sweetontology.net/phenEnvirImpact/> .
+@prefix ns013: <http://sweetontology.net/phenOcean/> .
+@prefix ns014: <http://sweetontology.net/phenOceanCoastal/> .
+@prefix ns015: <http://sweetontology.net/phenSolid/> .
+@prefix ns016: <http://sweetontology.net/phenSystem/> .
+@prefix ns017: <http://sweetontology.net/phenWave/> .
+@prefix ns018: <http://sweetontology.net/phenWaveNoise/> .
+@prefix ns019: <http://sweetontology.net/proc/> .
+@prefix ns020: <http://sweetontology.net/prop/> .
+@prefix ns021: <http://sweetontology.net/propCategorical/> .
+@prefix ns022: <http://sweetontology.net/propDifference/> .
+@prefix ns023: <http://sweetontology.net/propEnergyFlux/> .
+@prefix ns024: <http://sweetontology.net/propFraction/> .
+@prefix ns025: <http://sweetontology.net/propFunction/> .
+@prefix ns026: <http://sweetontology.net/propIndex/> .
+@prefix ns027: <http://sweetontology.net/propOrdinal/> .
+@prefix ns028: <http://sweetontology.net/propPressure/> .
+@prefix ns029: <http://sweetontology.net/propQuantity/> .
+@prefix ns030: <http://sweetontology.net/propSpace/> .
+@prefix ns031: <http://sweetontology.net/propSpaceDistance/> .
+@prefix ns032: <http://sweetontology.net/propSpaceHeight/> .
+@prefix ns033: <http://sweetontology.net/realm/> .
+@prefix ns034: <http://sweetontology.net/realmHydro/> .
+@prefix ns035: <http://sweetontology.net/realmHydroBody/> .
+@prefix ns036: <http://sweetontology.net/realmLandCoastal/> .
+@prefix ns037: <http://sweetontology.net/realmLandform/> .
+@prefix ns038: <http://sweetontology.net/repr/> .
+@prefix ns039: <http://sweetontology.net/reprDataModel/> .
+@prefix ns040: <http://sweetontology.net/reprDataProduct/> .
+@prefix ns041: <http://sweetontology.net/reprMath/> .
+@prefix ns042: <http://sweetontology.net/reprMathGraph/> .
+@prefix ns043: <http://sweetontology.net/reprMathSolution/> .
+@prefix ns044: <http://sweetontology.net/reprSciComponent/> .
+@prefix ns045: <http://sweetontology.net/reprSciModel/> .
+@prefix ns046: <http://sweetontology.net/reprSpaceGeometry/> .
+@prefix ns047: <http://sweetontology.net/reprTime/> .
+@prefix ns048: <http://sweetontology.net/state/> .
+@prefix ns049: <http://sweetontology.net/stateRoleGeographic/> .
+@prefix ns050: <http://sweetontology.net/stateSpaceConfiguration/> .
+@prefix ns051: <http://sweetontology.net/stateSpectralBand/> .
+@prefix ns052: <http://www.w3.org/ns/mls#> .
+@prefix ns053: <https://ontoupagus.example.org/ontologies/coastal-sds#> .
+@prefix ns054: <https://w3id.org/aio/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+ns001:HumanActivity skos:prefLabel "human activity"@en .
+
+ns002:Correction skos:prefLabel "correction"@en .
+
+ns002:Experiment skos:prefLabel "experiment"@en .
+
+ns002:ExperimentActivity skos:prefLabel "experiment activity"@en .
+
+ns002:Investigation skos:altLabel "investigate"@en ;
+    skos:prefLabel "investigation"@en .
+
+ns002:Research skos:prefLabel "research"@en .
+
+ns002:Validation skos:prefLabel "validation"@en .
+
+ns003:ChemicalSubstance skos:altLabel "chemical"@en ;
+    skos:prefLabel "chemical substance"@en .
+
+ns003:Mixture skos:altLabel "mixed chemical substance"@en ;
+    skos:prefLabel "mixture"@en .
+
+ns003:Substance skos:prefLabel "substance"@en .
+
+ns004:Equipment skos:prefLabel "equipment"@en .
+
+ns004:Infrastructure skos:prefLabel "infrastructure"@en .
+
+ns004:MaterialThing skos:prefLabel "material thing"@en .
+
+ns004:Satellite skos:prefLabel "satellite"@en .
+
+ns004:Spacecraft skos:prefLabel "spacecraft"@en .
+
+ns004:TransportationEquipment skos:prefLabel "transportation equipment"@en .
+
+ns004:Vehicle skos:prefLabel "vehicle"@en .
+
+ns005:Platform skos:prefLabel "platform"@en .
+
+ns005:Structure skos:prefLabel "structure"@en .
+
+ns006:GPS skos:altLabel "global positioning system"@en ;
+    skos:prefLabel "gps"@en .
+
+ns006:GlobalPositioningSystem skos:altLabel "gps"@en ;
+    skos:prefLabel "global positioning system"@en .
+
+ns006:Instrument skos:altLabel "device"@en ;
+    skos:prefLabel "instrument"@en .
+
+ns006:LIDAR skos:prefLabel "lidar"@en .
+
+ns006:Radar skos:prefLabel "radar"@en .
+
+ns006:Sensor skos:prefLabel "sensor"@en .
+
+ns007:Sand skos:prefLabel "sand"@en .
+
+ns007:Sediment skos:prefLabel "sediment"@en .
+
+ns008:Phenomena skos:prefLabel "phenomena"@en .
+
+ns008:PlanetaryPhenomena skos:prefLabel "planetary phenomena"@en .
+
+ns009:AtmosphericPhenomena skos:prefLabel "atmospheric phenomena"@en .
+
+ns009:MeteorologicalPhenomena skos:prefLabel "meteorological phenomena"@en .
+
+ns009:Weather skos:altLabel "weather condition"@en ;
+    skos:prefLabel "weather"@en .
+
+ns010:Cloud skos:prefLabel "cloud"@en .
+
+ns011:GlobalCycle skos:prefLabel "global cycle"@en .
+
+ns011:PlanetaryOscillation skos:prefLabel "planetary oscillation"@en .
+
+ns011:Tide skos:prefLabel "tide"@en .
+
+ns012:EnvironmentalImpact skos:prefLabel "environmental impact"@en .
+
+ns012:OceanEnvironmentalImpact skos:prefLabel "ocean environmental impact"@en .
+
+ns012:SeaLevelRise skos:prefLabel "sea level rise"@en .
+
+ns013:OceanPhenomena skos:prefLabel "ocean phenomena"@en .
+
+ns014:BreakingWave skos:prefLabel "breaking wave"@en .
+
+ns014:CoastalPhenomena skos:prefLabel "coastal phenomena"@en .
+
+ns014:OceanTide skos:prefLabel "ocean tide"@en .
+
+ns015:Erosion skos:altLabel "erode"@en ;
+    skos:prefLabel "erosion"@en .
+
+ns015:SolidPhenomena skos:prefLabel "solid phenomena"@en .
+
+ns016:Change skos:prefLabel "change"@en .
+
+ns016:Oscillation skos:prefLabel "oscillation"@en .
+
+ns016:SystemPhenomena skos:prefLabel "system phenomena"@en .
+
+ns016:SystemStateChange skos:prefLabel "system state change"@en .
+
+ns016:Variability skos:prefLabel "variability"@en .
+
+ns017:Wave skos:prefLabel "wave"@en .
+
+ns017:WavePhenomena skos:prefLabel "wave phenomena"@en .
+
+ns018:Interference skos:prefLabel "interference"@en .
+
+ns018:Noise skos:prefLabel "noise"@en .
+
+ns019:Process skos:prefLabel "process"@en .
+
+ns020:Accuracy skos:prefLabel "accuracy"@en .
+
+ns020:Error skos:prefLabel "error"@en .
+
+ns020:Measure skos:prefLabel "measure"@en .
+
+ns020:Metric skos:prefLabel "metric"@en .
+
+ns020:PhysicalProperty skos:prefLabel "physical property"@en .
+
+ns020:Precision skos:prefLabel "precision"@en .
+
+ns020:Property skos:prefLabel "property"@en .
+
+ns020:Role skos:prefLabel "role"@en .
+
+ns020:StatisticalSummary skos:prefLabel "statistical summary"@en .
+
+ns020:WaveProperty skos:prefLabel "wave property"@en .
+
+ns021:CategoricalProperty skos:prefLabel "categorical property"@en .
+
+ns021:Group skos:prefLabel "group"@en .
+
+ns022:Anomaly skos:prefLabel "anomaly"@en .
+
+ns022:Deviation skos:prefLabel "deviation"@en .
+
+ns023:Intensity skos:altLabel "flux density"@en ;
+    skos:prefLabel "intensity"@en .
+
+ns024:CloudCover skos:prefLabel "cloud cover"@en .
+
+ns024:FractionalQuantity skos:prefLabel "fractional quantity"@en .
+
+ns024:Probability skos:prefLabel "probability"@en .
+
+ns024:Reflectance skos:prefLabel "reflectance"@en .
+
+ns025:Maximum skos:prefLabel "maximum"@en .
+
+ns025:Median skos:prefLabel "median"@en .
+
+ns025:Minimum skos:prefLabel "minimum"@en .
+
+ns025:Moment skos:prefLabel "moment"@en .
+
+ns025:Percentile skos:prefLabel "percentile"@en .
+
+ns025:Spread skos:prefLabel "spread"@en .
+
+ns025:StandardDeviation skos:prefLabel "standard deviation"@en .
+
+ns025:Threshold skos:prefLabel "threshold"@en .
+
+ns025:Variance skos:prefLabel "variance"@en .
+
+ns026:Index skos:prefLabel "index"@en .
+
+ns027:SpectralBand skos:prefLabel "spectral band"@en .
+
+ns028:Pressure skos:prefLabel "pressure"@en .
+
+ns028:Stress skos:prefLabel "stress"@en .
+
+ns029:Flux skos:prefLabel "flux"@en .
+
+ns029:IntensiveProperty skos:prefLabel "intensive property"@en .
+
+ns029:IntervalQuantity skos:prefLabel "interval quantity"@en .
+
+ns029:PhysicalQuantity skos:prefLabel "physical quantity"@en .
+
+ns029:Quantity skos:altLabel "quantitative property"@en ;
+    skos:prefLabel "quantity"@en .
+
+ns029:ScientificQuantity skos:prefLabel "scientific quantity"@en .
+
+ns029:VectorQuantity skos:prefLabel "vector quantity"@en .
+
+ns030:LinearExtent skos:prefLabel "linear extent"@en .
+
+ns030:Shape skos:prefLabel "shape"@en .
+
+ns030:SpatialConfiguration skos:altLabel "configuration"@en ;
+    skos:prefLabel "spatial configuration"@en .
+
+ns030:SpatialExtent skos:prefLabel "spatial extent"@en .
+
+ns030:SpatialMeasure skos:prefLabel "spatial measure"@en .
+
+ns030:SpatialProperty skos:prefLabel "spatial property"@en .
+
+ns031:Distance skos:prefLabel "distance"@en .
+
+ns031:Length skos:prefLabel "length"@en .
+
+ns031:WavelengthBand skos:prefLabel "wavelength band"@en .
+
+ns032:Altitude skos:altLabel "elevation"@en ;
+    skos:prefLabel "altitude"@en .
+
+ns032:Elevation skos:altLabel "altitude"@en ;
+    skos:prefLabel "elevation"@en .
+
+ns032:Height skos:prefLabel "height"@en .
+
+ns032:Topography skos:prefLabel "topography"@en .
+
+ns032:VerticalExtent skos:prefLabel "vertical extent"@en .
+
+ns033:PlanetaryRealm skos:prefLabel "planetary realm"@en .
+
+ns033:Realm skos:prefLabel "realm"@en .
+
+ns034:HydrosphereFeature skos:prefLabel "hydrosphere feature"@en .
+
+ns034:SurfaceWater skos:prefLabel "surface water"@en .
+
+ns035:Basin skos:prefLabel "basin"@en .
+
+ns035:BodyOfWater skos:prefLabel "body of water"@en .
+
+ns036:Coastal skos:altLabel "coastal region"@en ;
+    skos:prefLabel "coastal"@en .
+
+ns036:CoastalRegion skos:altLabel "coastal"@en ;
+    skos:prefLabel "coastal region"@en .
+
+ns036:Intertidal skos:altLabel "intertidal zone"@en ;
+    skos:prefLabel "intertidal"@en .
+
+ns036:Shore skos:altLabel "shoreline"@en ;
+    skos:prefLabel "shore"@en .
+
+ns036:Shoreline skos:altLabel "shore"@en,
+        "shoreline (physical entity)"@en,
+        "water-land transition"@en ;
+    skos:prefLabel "shoreline"@en .
+
+ns036:Tidal skos:prefLabel "tidal"@en .
+
+ns037:Land skos:altLabel "land region"@en,
+        "land surface"@en,
+        "surface region"@en ;
+    skos:prefLabel "land"@en .
+
+ns038:Dimension skos:prefLabel "dimension"@en .
+
+ns038:Representation skos:prefLabel "representation"@en .
+
+ns039:DataModel skos:prefLabel "data model"@en .
+
+ns039:Grid skos:prefLabel "grid"@en .
+
+ns039:Raster skos:prefLabel "raster"@en .
+
+ns040:Image skos:prefLabel "image"@en .
+
+ns041:Interval skos:prefLabel "interval"@en .
+
+ns041:Neighborhood skos:prefLabel "neighborhood"@en .
+
+ns041:NumericalEntity skos:prefLabel "numerical entity"@en .
+
+ns042:Edge skos:prefLabel "edge"@en .
+
+ns042:Graph skos:prefLabel "graph"@en .
+
+ns042:StructuralComponent skos:prefLabel "structural component"@en .
+
+ns042:StructuralModel skos:prefLabel "structural model"@en .
+
+ns043:Algorithm skos:prefLabel "algorithm"@en .
+
+ns043:Solution skos:prefLabel "solution"@en .
+
+ns044:Environment skos:prefLabel "environment"@en .
+
+ns044:SystemComponent skos:altLabel "component"@en ;
+    skos:prefLabel "system component"@en .
+
+ns045:Model skos:altLabel "scientific model"@en ;
+    skos:prefLabel "model"@en .
+
+ns046:Contour skos:prefLabel "contour"@en .
+
+ns046:GeometricalObject skos:prefLabel "geometrical object"@en .
+
+ns046:Region skos:prefLabel "region"@en .
+
+ns046:Surface skos:prefLabel "surface"@en .
+
+ns047:Local skos:prefLabel "local"@en .
+
+ns047:LocalTime skos:prefLabel "local time"@en .
+
+ns047:TemporalEntity skos:altLabel "duration"@en ;
+    skos:prefLabel "temporal entity"@en .
+
+ns047:TemporalReference skos:altLabel "time reference"@en ;
+    skos:prefLabel "temporal reference"@en .
+
+ns047:TimeZone skos:prefLabel "time zone"@en .
+
+ns048:State skos:prefLabel "state"@en .
+
+ns049:Barrier skos:prefLabel "barrier"@en .
+
+ns049:Face skos:altLabel "boundary"@en ;
+    skos:prefLabel "face"@en .
+
+ns049:GeographicRole skos:prefLabel "geographic role"@en .
+
+ns049:Separation skos:prefLabel "separation"@en .
+
+ns050:Projection skos:prefLabel "projection"@en .
+
+ns050:Shadow skos:prefLabel "shadow"@en .
+
+ns051:NarrowBand skos:altLabel "narrow spectrum"@en ;
+    skos:prefLabel "narrow band"@en .
+
+rdfs:seeAlso a owl:AnnotationProperty .
+
+skos:altLabel a owl:AnnotationProperty .
+
+skos:closeMatch a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:exactMatch a owl:AnnotationProperty .
+
+skos:prefLabel a owl:AnnotationProperty .
+
+ns052:Algorithm skos:altLabel "algorithm"@en ;
+    skos:prefLabel "algorithm (mlschema)"@en .
+
+ns052:Data skos:prefLabel "data"@en .
+
+ns052:DataCharacteristic skos:prefLabel "data characteristic"@en .
+
+ns052:Dataset skos:prefLabel "dataset"@en .
+
+ns052:DatasetCharacteristic skos:prefLabel "dataset characteristic"@en .
+
+ns052:EvaluationMeasure skos:prefLabel "evaluation measure"@en .
+
+ns052:EvaluationProcedure skos:prefLabel "evaluation procedure"@en .
+
+ns052:EvaluationSpecification skos:prefLabel "evaluation specification"@en .
+
+ns052:Experiment skos:altLabel "experiment"@en ;
+    skos:prefLabel "experiment (mlschema)"@en .
+
+ns052:Feature skos:prefLabel "feature"@en .
+
+ns052:FeatureCharacteristic skos:prefLabel "feature characteristic"@en .
+
+ns052:HyperParameter skos:prefLabel "hyper parameter"@en .
+
+ns052:HyperParameterSetting skos:prefLabel "hyper parameter setting"@en .
+
+ns052:Implementation skos:prefLabel "implementation"@en .
+
+ns052:ImplementationCharacteristic skos:prefLabel "implementation characteristic"@en .
+
+ns052:InformationEntity skos:prefLabel "information entity"@en .
+
+ns052:Model skos:altLabel "model"@en ;
+    skos:prefLabel "model (mlschema)"@en .
+
+ns052:ModelCharacteristic skos:prefLabel "model characteristic"@en .
+
+ns052:ModelEvaluation skos:prefLabel "model evaluation"@en .
+
+ns052:Process skos:altLabel "Process"@en ;
+    skos:prefLabel "Process (mlschema)"@en .
+
+ns052:Quality skos:prefLabel "quality"@en .
+
+ns052:Run skos:prefLabel "run"@en .
+
+ns052:Software skos:prefLabel "software"@en .
+
+ns052:Study skos:prefLabel "study"@en .
+
+ns052:Task skos:prefLabel "task"@en .
+
+ns053:ActiveContourModel skos:altLabel "ACMs"@en,
+        "Active Contour Models"@en ;
+    skos:prefLabel "active contour model"@en .
+
+ns053:AirborneLidarSensor skos:altLabel "airborne LiDAR"@en ;
+    skos:prefLabel "airborne lidar sensor"@en .
+
+ns053:AutomatedWaterExtractionIndex skos:altLabel "AWEI"@en,
+        "Automated Water Extraction Index"@en,
+        "SWIR1"@en ;
+    skos:prefLabel "automated water extraction index"@en .
+
+ns053:AverageEuclideanDistance skos:altLabel "AED"@en,
+        "Average Euclidean distance"@en ;
+    skos:prefLabel "average euclidean distance"@en .
+
+ns053:BackpackMobileMappingSystem skos:altLabel "backpack Mobile Mapping System"@en ;
+    skos:prefLabel "backpack mobile mapping system"@en .
+
+ns053:BeachFaceSlope skos:altLabel "MHWS"@en,
+        "MSL"@en,
+        "beach face slope"@en,
+        "beachface slope"@en ;
+    skos:prefLabel "beach-face slope"@en .
+
+ns053:BeachState skos:prefLabel "beach state"@en .
+
+ns053:BeachSystemSectorization skos:altLabel "beach systems sectorization"@en ;
+    skos:prefLabel "beach system sectorization"@en .
+
+ns053:BufferOverlayMethod skos:altLabel "buffer-overlay method"@en ;
+    skos:prefLabel "buffer overlay method"@en .
+
+ns053:CannyEdgeDetection skos:altLabel "Canny edge detection"@en,
+        "Canny edge detector"@en ;
+    skos:prefLabel "canny edge detection"@en .
+
+ns053:CloudMasking skos:prefLabel "cloud masking"@en .
+
+ns053:CoastalAnalystSystemFromSpaceImageryEngine skos:altLabel "CASSIE"@en ;
+    skos:prefLabel "coastal analyst system from space imagery engine"@en .
+
+ns053:CoastalErosion skos:altLabel "Coastal erosion"@en,
+        "erosion"@en ;
+    skos:prefLabel "coastal erosion"@en .
+
+ns053:CoastlineSceneKnowledgeGraph skos:altLabel "CSKG"@en ;
+    skos:prefLabel "coastline scene knowledge graph"@en .
+
+ns053:CoastsatPythonToolkit skos:altLabel "CoastSat"@en,
+        "CoastSat Python toolkit"@en ;
+    skos:prefLabel "coastsat python toolkit"@en .
+
+ns053:CoastsegPythonToolkit skos:altLabel "CoastSeg"@en ;
+    skos:prefLabel "coastseg python toolkit"@en .
+
+ns053:ConstantFalseAlarmRateAlgorithm skos:altLabel "CFAR"@en,
+        "Constant False Alarm Rate"@en ;
+    skos:prefLabel "constant false alarm rate algorithm"@en .
+
+ns053:ConvolutionalNeuralNetwork skos:altLabel "convolutional neural networks"@en ;
+    skos:prefLabel "convolutional neural network"@en .
+
+ns053:DeepsaNet skos:altLabel "CNN"@en,
+        "DeepSA-Net"@en ;
+    skos:prefLabel "deepsa-net"@en .
+
+ns053:DiceSimilarityCoefficient skos:altLabel "Dice coefficient"@en,
+        "JSC"@en ;
+    skos:prefLabel "dice similarity coefficient"@en .
+
+ns053:DigitalElevationModel skos:altLabel "DEMs"@en,
+        "Digital Elevation Models"@en ;
+    skos:prefLabel "digital elevation model"@en .
+
+ns053:DigitalShorelineAnalysisSystem skos:altLabel "DSAS"@en,
+        "Digital Shoreline Analysis System"@en ;
+    skos:prefLabel "digital shoreline analysis system"@en .
+
+ns053:DigitalTerrainModel skos:altLabel "DTM"@en,
+        "Digital Terrain Model"@en,
+        "NDWI"@en ;
+    skos:prefLabel "digital terrain model"@en .
+
+ns053:DigitizedShoreline skos:prefLabel "digitized shoreline"@en .
+
+ns053:DirectDifferenceWaterIndex skos:altLabel "Direct Difference Water Index"@en ;
+    skos:prefLabel "direct difference water index"@en .
+
+ns053:DistanceRegularizedLevelSetEvolutionAlgorithm skos:altLabel "DRLSE"@en ;
+    skos:prefLabel "distance regularized level set evolution algorithm"@en .
+
+ns053:DroneMapping skos:altLabel "Drone mapping"@en,
+        "UAVs"@en ;
+    skos:prefLabel "drone mapping"@en .
+
+ns053:EarthObservationSatellite skos:prefLabel "earth observation satellite"@en .
+
+ns053:EarthPlatform skos:prefLabel "earth platform"@en .
+
+ns053:EndPointRate skos:altLabel "EPR"@en,
+        "End Point Rate"@en,
+        "LRR"@en ;
+    skos:prefLabel "end point rate"@en .
+
+ns053:F1Score skos:altLabel "F1 score"@en ;
+    skos:prefLabel "f1 score"@en .
+
+ns053:Fes2014GlobalOceanTideModel skos:altLabel "FES2014"@en ;
+    skos:prefLabel "fes2014 global ocean tide model"@en .
+
+ns053:GaussianSmoothingFilter skos:altLabel "1-D Gaussian filter"@en ;
+    skos:prefLabel "gaussian smoothing filter"@en .
+
+ns053:GeospatialDataset skos:prefLabel "geospatial dataset"@en .
+
+ns053:GlobalPositioningSystemSensor skos:altLabel "GPS"@en ;
+    skos:prefLabel "global positioning system sensor"@en .
+
+ns053:HeadlandSedimentBypassing skos:altLabel "headland sediment bypass"@en ;
+    skos:prefLabel "headland sediment bypassing"@en .
+
+ns053:HedUnet skos:altLabel "HED-UNet"@en ;
+    skos:prefLabel "hed-unet"@en .
+
+ns053:HierarchicalClusteringAlgorithm skos:altLabel "Hierarchical Clustering"@en ;
+    skos:prefLabel "hierarchical clustering algorithm"@en .
+
+ns053:HightideSdsShorelineAlgorithm skos:altLabel "HighTide-SDS"@en ;
+    skos:prefLabel "hightide-sds shoreline algorithm"@en .
+
+ns053:HovmollerDiagram skos:altLabel "Hovmoller diagram"@en ;
+    skos:prefLabel "hovmoller diagram"@en .
+
+ns053:HyperspectralSatelliteImage skos:altLabel "HSI"@en,
+        "MSI"@en,
+        "hyperspectral imaging"@en ;
+    skos:prefLabel "hyperspectral satellite image"@en .
+
+ns053:ImageMethod skos:prefLabel "image method"@en .
+
+ns053:IntersectionOverUnion skos:altLabel "Intersection over Union"@en,
+        "IoU"@en ;
+    skos:prefLabel "intersection over union"@en .
+
+ns053:IterativeSelfOrganizingDataAnalysisAlgorithm skos:altLabel "Iterative Self-Organizing Data Analysis"@en ;
+    skos:prefLabel "iterative self-organizing data analysis algorithm"@en .
+
+ns053:JNetDynamicAlgorithm skos:altLabel "J-Net Dynamic"@en ;
+    skos:prefLabel "j-net dynamic algorithm"@en .
+
+ns053:KalmanFilter skos:altLabel "Kalman Filter"@en ;
+    skos:prefLabel "kalman filter"@en .
+
+ns053:LaenetMultiTaskConvolutionalNetwork skos:altLabel "LaeNet"@en ;
+    skos:prefLabel "laenet multi-task convolutional network"@en .
+
+ns053:LeeSpeckleFilter skos:altLabel "Lee filter"@en ;
+    skos:prefLabel "lee speckle filter"@en .
+
+ns053:LevelSetMethod skos:prefLabel "level set method"@en .
+
+ns053:LidarSensor skos:altLabel "LiDAR sensor"@en ;
+    skos:prefLabel "lidar sensor"@en .
+
+ns053:LinearRegressionRate skos:altLabel "EPR"@en,
+        "LRR"@en,
+        "Linear Regression Rate"@en ;
+    skos:prefLabel "linear regression rate"@en .
+
+ns053:MarchingSquaresAlgorithm skos:altLabel "Marching Squares"@en ;
+    skos:prefLabel "marching squares algorithm"@en .
+
+ns053:MathematicalMorphologicalOperation skos:altLabel "mathematical morphologic operations"@en ;
+    skos:prefLabel "mathematical morphological operation"@en .
+
+ns053:Matlab skos:altLabel "MATLAB"@en ;
+    skos:prefLabel "matlab"@en .
+
+ns053:MedianFilter skos:altLabel "2D median filter"@en ;
+    skos:prefLabel "median filter"@en .
+
+ns053:ModifiedNormalizedDifferenceWaterIndex skos:altLabel "MNDWI"@en,
+        "Modified Normalized Difference Water Index"@en,
+        "NDWI"@en ;
+    skos:prefLabel "modified normalized difference water index"@en .
+
+ns053:MultilayerPerceptron skos:altLabel "Multilayer Perceptron"@en ;
+    skos:prefLabel "multilayer perceptron"@en .
+
+ns053:NetShorelineMovement skos:prefLabel "net shoreline movement"@en .
+
+ns053:NetworkArchitecture skos:prefLabel "network architecture"@en .
+
+ns053:NormalizedDifferenceWaterIndex skos:altLabel "AWEI"@en,
+        "CMI"@en,
+        "CWI"@en,
+        "MNDWI"@en,
+        "NDVI"@en,
+        "NDWI"@en,
+        "Normalized Difference Water Index"@en,
+        "TCW"@en ;
+    skos:prefLabel "normalized difference water index"@en .
+
+ns053:OpticalSatelliteImage skos:altLabel "multi-spectral bands"@en,
+        "multispectral satellite images"@en,
+        "public satellite imagery"@en,
+        "satellite imagery"@en ;
+    skos:prefLabel "optical satellite image"@en .
+
+ns053:OrthomosaicImage skos:altLabel "DTM"@en,
+        "NDWI"@en ;
+    skos:prefLabel "orthomosaic image"@en .
+
+ns053:OtsuThresholdingAlgorithm skos:altLabel "Otsu (1979) algorithm"@en,
+        "Otsu thresholding algorithm"@en,
+        "Otsu thresholding method"@en,
+        "Otsu's thresholding"@en ;
+    skos:prefLabel "otsu thresholding algorithm"@en .
+
+ns053:Pix4dMapper skos:altLabel "Pix4D Mapper"@en ;
+    skos:prefLabel "pix4d mapper"@en .
+
+ns053:PlanetscopeSatellite skos:altLabel "Planetscope"@en ;
+    skos:prefLabel "planetscope satellite"@en .
+
+ns053:ProbabilityDensityFunctionThresholding skos:altLabel "probability density function thresholding procedure"@en ;
+    skos:prefLabel "probability density function thresholding"@en .
+
+ns053:PytmdPythonLibrary skos:altLabel "pyTMD"@en ;
+    skos:prefLabel "pytmd python library"@en .
+
+ns053:RealTimeKinematicDifferentialGpsSensor skos:altLabel "RTK-DGPS"@en ;
+    skos:prefLabel "real-time kinematic differential gps sensor"@en .
+
+ns053:RealTimeKinematicGlobalNavigationSatelliteSystem skos:altLabel "ATV"@en,
+        "RTK-GNSS"@en ;
+    skos:prefLabel "real-time kinematic global navigation satellite system"@en .
+
+ns053:RootMeanSquareError skos:altLabel "RMSE"@en,
+        "STD"@en ;
+    skos:prefLabel "root mean square error"@en .
+
+ns053:SatelliteDerivedShoreline skos:altLabel "SDS"@en,
+        "SDW"@en,
+        "satellite-derived shorelines"@en ;
+    skos:prefLabel "satellite-derived shoreline"@en .
+
+ns053:SatelliteDerivedWaterline skos:altLabel "SDW"@en,
+        "satellite-derived waterlines"@en ;
+    skos:prefLabel "satellite-derived waterline"@en .
+
+ns053:SatelliteMultispectralSensor skos:altLabel "Satellite multispectral sensors"@en ;
+    skos:prefLabel "satellite multispectral sensor"@en .
+
+ns053:SauvolaLocalThresholdingAlgorithm skos:altLabel "Sauvola algorithm"@en ;
+    skos:prefLabel "sauvola local thresholding algorithm"@en .
+
+ns053:SegmentationZooModel skos:altLabel "Segmentation Zoo"@en ;
+    skos:prefLabel "segmentation zoo model"@en .
+
+ns053:SemanticSegmentation skos:prefLabel "semantic segmentation"@en .
+
+ns053:Sentinel2Satellite skos:altLabel "Sentinel-2"@en ;
+    skos:prefLabel "sentinel-2 satellite"@en .
+
+ns053:Sentinel2WaterEdgesDataset skos:altLabel "SWED"@en,
+        "Sentinel-2 Water Edges Dataset"@en ;
+    skos:prefLabel "sentinel-2 water edges dataset"@en .
+
+ns053:ShoreNormalTransect skos:altLabel "shore-normal transects"@en,
+        "shore-perpendicular transect"@en ;
+    skos:prefLabel "shore-normal transect"@en .
+
+ns053:ShorelineCoastalEnvelope skos:prefLabel "shoreline coastal envelope"@en .
+
+ns053:ShorelineDetection skos:altLabel "MNDWI"@en,
+        "Satellite Derived Shoreline"@en,
+        "coastline detection"@en,
+        "coastline extraction"@en,
+        "shoreline delineation"@en,
+        "shoreline extraction"@en ;
+    skos:prefLabel "shoreline detection"@en .
+
+ns053:ShorelineDigitization skos:altLabel "Shoreline digitization"@en ;
+    skos:prefLabel "shoreline digitization"@en .
+
+ns053:ShorelineMappingBenchmarkFramework skos:altLabel "benchmarking framework"@en ;
+    skos:prefLabel "shoreline mapping benchmark framework"@en .
+
+ns053:ShorelineMetric skos:prefLabel "shoreline metric"@en .
+
+ns053:ShorelineOutputArtifact skos:altLabel "satellite-derived shoreline"@en,
+        "shorelines"@en ;
+    skos:prefLabel "shoreline (output artifact)"@en .
+
+ns053:ShorelinePositionTimeSeries skos:altLabel "shoreline position timeseries"@en ;
+    skos:prefLabel "shoreline position time series"@en .
+
+ns053:ShorelinemonitorCloudWorkflow skos:altLabel "ShorelineMonitor"@en ;
+    skos:prefLabel "shorelinemonitor cloud workflow"@en .
+
+ns053:ShorexShorelineExtractionSoftware skos:altLabel "SHOREX"@en ;
+    skos:prefLabel "shorex shoreline extraction software"@en .
+
+ns053:SpatialMetric skos:prefLabel "spatial metric"@en .
+
+ns053:SpeckleNoise skos:prefLabel "speckle noise"@en .
+
+ns053:SpectralIndex skos:prefLabel "spectral index"@en .
+
+ns053:Spot6MultispectralImage skos:altLabel "GIS"@en,
+        "SPOT6 MS images"@en ;
+    skos:prefLabel "spot-6 multispectral image"@en .
+
+ns053:SubPixelImageCoregistration skos:altLabel "co-registration"@en ;
+    skos:prefLabel "sub-pixel image coregistration"@en .
+
+ns053:SyntheticApertureRadar skos:altLabel "Synthetic aperture radar"@en ;
+    skos:prefLabel "synthetic aperture radar"@en .
+
+ns053:SyntheticApertureRadarImage skos:altLabel "SAR"@en,
+        "Synthetic aperture radar (SAR) images"@en ;
+    skos:prefLabel "synthetic aperture radar image"@en .
+
+ns053:SyntheticApertureRadarSensor skos:altLabel "SAR"@en,
+        "synthetic aperture radar"@en ;
+    skos:prefLabel "synthetic aperture radar sensor"@en .
+
+ns053:ThresholdingAlgorithm skos:prefLabel "thresholding algorithm"@en .
+
+ns053:TidalAliasing skos:prefLabel "tidal aliasing"@en .
+
+ns053:TidalCorrection skos:altLabel "frequency-domain analysis"@en ;
+    skos:prefLabel "tidal correction"@en .
+
+ns053:TimeSeriesValidation skos:prefLabel "time-series validation"@en .
+
+ns053:TransectIntersection skos:prefLabel "transect intersection"@en .
+
+ns053:UNet skos:altLabel "CNNs"@en,
+        "DSAS"@en,
+        "GF1"@en,
+        "SWED"@en,
+        "U-Net"@en,
+        "ZY3"@en ;
+    skos:prefLabel "u-net"@en .
+
+ns053:UNet3 skos:altLabel "U-Net 3+"@en ;
+    skos:prefLabel "u-net 3+"@en .
+
+ns053:UnmannedAerialVehicle skos:altLabel "UAVs"@en,
+        "Unmanned Aerial Vehicles"@en ;
+    skos:prefLabel "unmanned aerial vehicle"@en .
+
+ns053:UnmannedAerialVehiclePlatform skos:altLabel "UAVs"@en,
+        "Unmanned Aerial Vehicle"@en ;
+    skos:prefLabel "unmanned aerial vehicle platform"@en .
+
+ns053:WNetSegmentationArchitecture skos:altLabel "W-net"@en ;
+    skos:prefLabel "w-net segmentation architecture"@en .
+
+ns053:WaterlineDetectionAlgorithm skos:prefLabel "waterline detection algorithm"@en .
+
+ns053:Waternet skos:altLabel "WaterNet"@en ;
+    skos:prefLabel "waternet"@en .
+
+ns053:WatershedSegmentation skos:prefLabel "watershed segmentation"@en .
+
+ns053:WaveRunup skos:altLabel "Wave runup"@en,
+        "wave run-up"@en ;
+    skos:prefLabel "wave runup"@en .
+
+ns053:WaveSetup skos:prefLabel "wave setup"@en .
+
+ns053:WaveSetupCorrection skos:prefLabel "wave setup correction"@en .
+
+ns053:WeightedLinearRegressionRate skos:altLabel "WLR"@en,
+        "Weighted Linear Regression Rate"@en ;
+    skos:prefLabel "weighted linear regression rate"@en .
+
+ns054:AbstractRNNCell skos:prefLabel "AbstractRNNCell"@en .
+
+ns054:ActivationLayer skos:prefLabel "Activation Layer"@en .
+
+ns054:ActiveLearning skos:altLabel "Query Learning"@en ;
+    skos:prefLabel "Active Learning"@en .
+
+ns054:ActivityBias skos:prefLabel "Activity Bias"@en .
+
+ns054:ActivityRegularizationLayer skos:prefLabel "ActivityRegularization Layer"@en .
+
+ns054:AdaptiveAvgPool1DLayer skos:altLabel "AdaptiveAvgPool1D"@en ;
+    skos:prefLabel "AdaptiveAvgPool1D Layer"@en .
+
+ns054:AdaptiveAvgPool2DLayer skos:altLabel "AdaptiveAvgPool2D"@en ;
+    skos:prefLabel "AdaptiveAvgPool2D Layer"@en .
+
+ns054:AdaptiveAvgPool3DLayer skos:altLabel "AdaptiveAvgPool3D"@en ;
+    skos:prefLabel "AdaptiveAvgPool3D Layer"@en .
+
+ns054:AdaptiveMaxPool1DLayer skos:altLabel "AdaptiveMaxPool1D"@en ;
+    skos:prefLabel "AdaptiveMaxPool1D Layer"@en .
+
+ns054:AdaptiveMaxPool2DLayer skos:altLabel "AdaptiveMaxPool2D"@en ;
+    skos:prefLabel "AdaptiveMaxPool2D Layer"@en .
+
+ns054:AdaptiveMaxPool3DLayer skos:altLabel "AdaptiveMaxPool3D"@en ;
+    skos:prefLabel "AdaptiveMaxPool3D Layer"@en .
+
+ns054:AddLayer skos:prefLabel "Add Layer"@en .
+
+ns054:AdditionLayer skos:prefLabel "Addition Layer"@en .
+
+ns054:AdditiveAttentionLayer skos:prefLabel "AdditiveAttention Layer"@en .
+
+ns054:AlphaDropoutLayer skos:prefLabel "AlphaDropout Layer"@en .
+
+ns054:AmplificationBias skos:prefLabel "Amplification Bias"@en .
+
+ns054:AnchoringBias skos:prefLabel "Anchoring Bias"@en .
+
+ns054:AnnotatorReportingBias skos:prefLabel "Annotator Reporting Bias"@en .
+
+ns054:ArtificialNeuralNetwork skos:altLabel "ANN"@en,
+        "NN"@en ;
+    skos:prefLabel "Artificial Neural Network"@en .
+
+ns054:AssociationRuleLearning skos:prefLabel "Association Rule Learning"@en .
+
+ns054:AttentionLayer skos:prefLabel "Attention Layer"@en .
+
+ns054:AutoEncoderNetwork skos:altLabel "AE"@en ;
+    skos:prefLabel "Auto Encoder Network"@en .
+
+ns054:AutomationComplacencyBias skos:altLabel "Automation Complaceny"@en ;
+    skos:prefLabel "Automation Complacency Bias"@en .
+
+ns054:AutoregressiveConditionalHeteroskedasticity skos:altLabel "ARCH"@en ;
+    skos:prefLabel "Autoregressive Conditional Heteroskedasticity"@en .
+
+ns054:AutoregressiveDistributedLag skos:altLabel "ARDL"@en ;
+    skos:prefLabel "Autoregressive Distributed Lag"@en .
+
+ns054:AutoregressiveIntegratedMovingAverage skos:altLabel "ARIMA"@en ;
+    skos:prefLabel "Autoregressive Integrated Moving Average"@en .
+
+ns054:AutoregressiveLanguageModel skos:altLabel "generative language model"@en,
+        "sequence-to-sequence model"@en ;
+    skos:prefLabel "Autoregressive Language Model"@en .
+
+ns054:AutoregressiveMovingAverage skos:altLabel "ARMA"@en ;
+    skos:prefLabel "Autoregressive Moving Average"@en .
+
+ns054:AvailabilityHeuristicBias skos:altLabel "Availability Bias"@en,
+        "Availability Heuristic"@en ;
+    skos:prefLabel "Availability Heuristic Bias"@en .
+
+ns054:AverageLayer skos:prefLabel "Average Layer"@en .
+
+ns054:AveragePooling1DLayer skos:altLabel "AvgPool1D"@en ;
+    skos:prefLabel "AveragePooling1D Layer"@en .
+
+ns054:AveragePooling2DLayer skos:altLabel "AvgPool2D"@en ;
+    skos:prefLabel "AveragePooling2D Layer"@en .
+
+ns054:AveragePooling3DLayer skos:altLabel "AvgPool3D"@en ;
+    skos:prefLabel "AveragePooling3D Layer"@en .
+
+ns054:AvgPool1DLayer skos:altLabel "AvgPool1D"@en ;
+    skos:prefLabel "AvgPool1D Layer"@en .
+
+ns054:AvgPool2DLayer skos:altLabel "AvgPool2D"@en ;
+    skos:prefLabel "AvgPool2D Layer"@en .
+
+ns054:AvgPool3DLayer skos:altLabel "AvgPool3D"@en ;
+    skos:prefLabel "AvgPool3D Layer"@en .
+
+ns054:BackfedInputLayer skos:prefLabel "Backfed Input Layer"@en .
+
+ns054:BatchNorm1DLayer skos:altLabel "BatchNorm1D"@en ;
+    skos:prefLabel "BatchNorm1D Layer"@en .
+
+ns054:BatchNorm2DLayer skos:altLabel "BatchNorm2D"@en ;
+    skos:prefLabel "BatchNorm2D Layer"@en .
+
+ns054:BatchNorm3DLayer skos:altLabel "BatchNorm3D"@en ;
+    skos:prefLabel "BatchNorm3D Layer"@en .
+
+ns054:BatchNormalizationLayer skos:altLabel "BatchNorm"@en ;
+    skos:prefLabel "BatchNormalization Layer"@en .
+
+ns054:BayesianNetwork skos:prefLabel "Bayesian Network"@en .
+
+ns054:BehavioralBias skos:prefLabel "Behavioral Bias"@en .
+
+ns054:Bias skos:prefLabel "Bias"@en .
+
+ns054:Biclustering skos:altLabel "Block Clustering"@en,
+        "Co-clustering"@en,
+        "Joint Clustering"@en,
+        "Two-mode Clustering"@en,
+        "Two-way Clustering"@en ;
+    skos:prefLabel "Biclustering"@en .
+
+ns054:BidirectionalLayer skos:prefLabel "Bidirectional Layer"@en .
+
+ns054:BidirectionalTransformerLanguageModel skos:altLabel "BERT"@en,
+        "Bidirectional Transformer LM"@en ;
+    skos:prefLabel "Bidirectional Transformer Language Model"@en .
+
+ns054:BinaryClassification skos:prefLabel "Binary Classification"@en .
+
+ns054:BoltzmannMachineNetwork skos:altLabel "BM"@en,
+        "Sherrington–Kirkpatrick model with external field"@en,
+        "stochastic Hopfield network with hidden units"@en,
+        "stochastic Ising-Lenz-Little model"@en ;
+    skos:prefLabel "Boltzmann Machine Network"@en .
+
+ns054:CategoricalFeaturesPreprocessingLayer skos:prefLabel "Categorical Features Preprocessing Layer"@en .
+
+ns054:CategoryEncodingLayer skos:prefLabel "CategoryEncoding Layer"@en .
+
+ns054:CausalGraphicalModel skos:altLabel "Casaul Bayesian Network"@en,
+        "Casaul Graph"@en,
+        "DAG"@en,
+        "Directed Acyclic Graph"@en,
+        "Path Diagram"@en ;
+    skos:prefLabel "Causal Graphical Model"@en .
+
+ns054:CausalLLM skos:altLabel "Causal Large Language Model"@en,
+        "autoregressive"@en,
+        "unidirectional"@en ;
+    skos:prefLabel "Causal LLM"@en .
+
+ns054:CenterCropLayer skos:prefLabel "CenterCrop Layer"@en .
+
+ns054:Classification skos:prefLabel "Classification"@en .
+
+ns054:Cleaning skos:altLabel "Data Cleansing"@en,
+        "Data cleaning"@en,
+        "Standardization"@en,
+        "Text normalization"@en ;
+    skos:prefLabel "Cleaning"@en .
+
+ns054:Clustering skos:altLabel "Cluster analysis"@en ;
+    skos:prefLabel "Clustering"@en .
+
+ns054:CognitiveBias skos:prefLabel "Cognitive Bias"@en .
+
+ns054:CompositionalGeneralizationLLM skos:altLabel "Compositional Generalization Large Language Model"@en,
+        "out-of-distribution generalization"@en,
+        "systematic generalization"@en ;
+    skos:prefLabel "Compositional Generalization LLM"@en .
+
+ns054:ComputationalBias skos:altLabel "Statistical Bias"@en ;
+    skos:prefLabel "Computational Bias"@en .
+
+ns054:ConcatenateLayer skos:prefLabel "Concatenate Layer"@en .
+
+ns054:ConceptDriftBias skos:altLabel "Concept Drift"@en ;
+    skos:prefLabel "Concept Drift Bias"@en .
+
+ns054:ConfirmationBias skos:prefLabel "Confirmation Bias"@en .
+
+ns054:ConsumerBias skos:prefLabel "Consumer Bias"@en .
+
+ns054:ContentProductionBias skos:prefLabel "Content Production Bias"@en .
+
+ns054:ContinualLearning skos:altLabel "Incremental Learning"@en,
+        "Life-Long Learning"@en ;
+    skos:prefLabel "Continual Learning"@en .
+
+ns054:ContinualLearningLLM skos:altLabel "CL-Large Language Model"@en,
+        "Continual Learning Large Language Model"@en,
+        "catastrophic forgetting"@en,
+        "lifelong learning"@en ;
+    skos:prefLabel "Continual Learning LLM"@en .
+
+ns054:ContrastiveLearning skos:prefLabel "Contrastive Learning"@en .
+
+ns054:ContrastiveLearningLLM skos:altLabel "Representation learning"@en ;
+    skos:prefLabel "Contrastive Learning LLM"@en .
+
+ns054:ControllableLLM skos:altLabel "Controllable Large Language Model"@en,
+        "conditional generation"@en,
+        "guided generation"@en ;
+    skos:prefLabel "Controllable LLM"@en .
+
+ns054:ConvLSTM1DLayer skos:prefLabel "ConvLSTM1D Layer"@en .
+
+ns054:ConvLSTM2DLayer skos:prefLabel "ConvLSTM2D Layer"@en .
+
+ns054:ConvLSTM3DLayer skos:prefLabel "ConvLSTM3D Layer"@en .
+
+ns054:Convolution1DLayer skos:altLabel "Conv1D"@en,
+        "Conv1D Layer"@en,
+        "Convolution1D"@en,
+        "nn.Conv1D"@en ;
+    skos:prefLabel "Convolution1D Layer"@en .
+
+ns054:Convolution1DTransposeLayer skos:altLabel "Conv1DTranspose Layer"@en,
+        "ConvTranspose1D"@en,
+        "Convolution1DTranspose"@en,
+        "nn.ConvTranspose1D"@en ;
+    skos:prefLabel "Convolution1DTranspose Layer"@en .
+
+ns054:Convolution2DLayer skos:altLabel "Conv2D"@en,
+        "Conv2D Layer"@en,
+        "Convolution2D"@en,
+        "nn.Conv2D"@en ;
+    skos:prefLabel "Convolution2D Layer"@en .
+
+ns054:Convolution2DTransposeLayer skos:altLabel "Conv2DTranspose Layer"@en,
+        "ConvTranspose2D"@en,
+        "Convolution2DTranspose"@en,
+        "nn.ConvTranspose2D"@en ;
+    skos:prefLabel "Convolution2DTranspose Layer"@en .
+
+ns054:Convolution3DLayer skos:altLabel "Conv3D"@en,
+        "Conv3D Layer"@en,
+        "Convolution3D"@en,
+        "nn.Conv3D"@en ;
+    skos:prefLabel "Convolution3D Layer"@en .
+
+ns054:Convolution3DTransposeLayer skos:altLabel "Conv3DTranspose Layer"@en,
+        "ConvTranspose3D"@en,
+        "Convolution3DTranspose"@en,
+        "nn.ConvTranspose3D"@en ;
+    skos:prefLabel "Convolution3DTranspose Layer"@en .
+
+ns054:ConvolutionalLayer skos:prefLabel "Convolutional Layer"@en .
+
+ns054:Cropping1DLayer skos:prefLabel "Cropping1D Layer"@en .
+
+ns054:Cropping2DLayer skos:prefLabel "Cropping2D Layer"@en .
+
+ns054:Cropping3DLayer skos:prefLabel "Cropping3D Layer"@en .
+
+ns054:CrossDomainLLM skos:altLabel "Domain-General LLM"@en,
+        "cross-domain transfer"@en,
+        "domain adaptation"@en ;
+    skos:prefLabel "Cross-Domain LLM"@en .
+
+ns054:CurriculumLearning skos:altLabel "Complexity grading"@en,
+        "Sequential Learning"@en,
+        "Sequential learning"@en,
+        "Structured Learning"@en ;
+    skos:prefLabel "Curriculum Learning"@en .
+
+ns054:CurriculumLearningLLM skos:altLabel "Learning progression"@en ;
+    skos:prefLabel "Curriculum Learning LLM"@en .
+
+ns054:DataAugmentation skos:altLabel "Data Enrichment"@en,
+        "Data Expansion"@en,
+        "Paraphrasing"@en,
+        "Synonym replacement"@en ;
+    skos:prefLabel "Data Augmentation"@en .
+
+ns054:DataDredgingBias skos:altLabel "Data Dredging"@en ;
+    skos:prefLabel "Data Dredging Bias"@en .
+
+ns054:DataEnhancement skos:altLabel "AIO:PreprocessingSubset"@en ;
+    skos:prefLabel "DataEnhancement"@en .
+
+ns054:DataGenerationBias skos:prefLabel "Data Generation Bias"@en .
+
+ns054:DataImputation skos:prefLabel "Data Imputation"@en .
+
+ns054:DataPreparation skos:altLabel "Data Assembly"@en,
+        "Data Curation"@en,
+        "Data Processing"@en ;
+    skos:prefLabel "Data Preparation"@en .
+
+ns054:DatatoTextLLM skos:altLabel "Meaning representation"@en ;
+    skos:prefLabel "Data-to-Text LLM"@en .
+
+ns054:DecisionTree skos:prefLabel "Decision Tree"@en .
+
+ns054:DecoderLLM skos:prefLabel "Decoder LLM"@en .
+
+ns054:DeconvolutionalNetwork skos:altLabel "DN"@en ;
+    skos:prefLabel "Deconvolutional Network"@en .
+
+ns054:DeepActiveLearning skos:altLabel "DeepAL"@en ;
+    skos:prefLabel "Deep Active Learning"@en .
+
+ns054:DeepBeliefNetwork skos:altLabel "DBN"@en ;
+    skos:prefLabel "Deep Belief Network"@en .
+
+ns054:DeepConvolutionalInverseGraphicsNetwork skos:altLabel "DCIGN"@en ;
+    skos:prefLabel "Deep Convolutional Inverse Graphics Network"@en .
+
+ns054:DeepConvolutionalNetwork skos:altLabel "CNN"@en,
+        "ConvNet"@en,
+        "Convolutional Neural Network"@en,
+        "DCN"@en ;
+    skos:prefLabel "Deep Convolutional Network"@en .
+
+ns054:DeepFeedForwardNetwork skos:altLabel "DFF"@en,
+        "MLP"@en,
+        "Multilayer Perceptoron"@en ;
+    skos:prefLabel "Deep Feed-Forward Network"@en .
+
+ns054:DeepNeuralNetwork skos:altLabel "DNN"@en ;
+    skos:prefLabel "Deep Neural Network"@en .
+
+ns054:DeepTransferLearning skos:prefLabel "Deep Transfer Learning"@en .
+
+ns054:DenoisingAutoEncoder skos:altLabel "DAE"@en,
+        "Denoising Autoencoder"@en ;
+    skos:prefLabel "Denoising Auto Encoder"@en .
+
+ns054:DenseFeaturesLayer skos:prefLabel "DenseFeatures Layer"@en .
+
+ns054:DenseLayer skos:prefLabel "Dense Layer"@en .
+
+ns054:DeploymentBias skos:prefLabel "Deployment Bias"@en .
+
+ns054:DepthwiseConv1DLayer skos:prefLabel "DepthwiseConv1D Layer"@en .
+
+ns054:DepthwiseConv2DLayer skos:prefLabel "DepthwiseConv2D Layer"@en .
+
+ns054:DetectionBias skos:prefLabel "Detection Bias"@en .
+
+ns054:DialogueLLM skos:altLabel "Dialogue Large Language Model"@en,
+        "conversational AI"@en,
+        "multi-turn dialogue"@en ;
+    skos:prefLabel "Dialogue LLM"@en .
+
+ns054:DifferentiableLLM skos:altLabel "Differentiable Large Language Model"@en,
+        "end-to-end training"@en,
+        "fully backpropagable"@en ;
+    skos:prefLabel "Differentiable LLM"@en .
+
+ns054:DimensionalityReduction skos:altLabel "Dimension Reduction"@en ;
+    skos:prefLabel "Dimensionality Reduction"@en .
+
+ns054:DiscretizationLayer skos:prefLabel "Discretization Layer"@en .
+
+ns054:Distillation skos:altLabel "Knowledge compression"@en,
+        "Purification"@en,
+        "Refining"@en,
+        "Teacher-student model"@en ;
+    skos:prefLabel "Distillation"@en .
+
+ns054:DomainAdaptedLLM skos:altLabel "Domain-Adapted Large Language Model"@en,
+        "domain robustness"@en,
+        "transfer learning"@en ;
+    skos:prefLabel "Domain-Adapted LLM"@en .
+
+ns054:DotLayer skos:prefLabel "Dot Layer"@en .
+
+ns054:DropoutLayer skos:prefLabel "Dropout Layer"@en .
+
+ns054:DunningKrugerEffectBias skos:altLabel "Dunning-Kruger Effect"@en ;
+    skos:prefLabel "Dunning-Kruger Effect Bias"@en .
+
+ns054:DynamicConditionalCorrelation skos:altLabel "DCC"@en ;
+    skos:prefLabel "Dynamic Conditional Correlation"@en .
+
+ns054:ELUFunction skos:altLabel "ELU"@en,
+        "Exponential Linear Unit"@en ;
+    skos:prefLabel "ELU Function"@en .
+
+ns054:ELULayer skos:prefLabel "ELU Layer"@en .
+
+ns054:EchoStateNetwork skos:altLabel "ESN"@en ;
+    skos:prefLabel "Echo State Network"@en .
+
+ns054:EcologicalFallacyBias skos:altLabel "Ecological Fallacy"@en ;
+    skos:prefLabel "Ecological Fallacy Bias"@en .
+
+ns054:EmbeddingLayer skos:prefLabel "Embedding Layer"@en .
+
+ns054:EmbodiedLLM skos:altLabel "Embodied Large Language Model"@en,
+        "multimodal grounding"@en ;
+    skos:prefLabel "Embodied LLM"@en .
+
+ns054:EmergentBias skos:prefLabel "Emergent Bias"@en .
+
+ns054:EncoderDecoderLLM skos:prefLabel "Encoder-Decoder LLM"@en .
+
+ns054:EncoderLLM skos:prefLabel "Encoder LLM"@en .
+
+ns054:EnergyBasedLLM skos:altLabel "Energy-Based Large Language Model"@en,
+        "energy scoring"@en,
+        "explicit density modeling"@en ;
+    skos:prefLabel "Energy-Based LLM"@en .
+
+ns054:EnsembleLearning skos:prefLabel "Ensemble Learning"@en .
+
+ns054:ErrorPropagationBias skos:altLabel "Error Propagation"@en ;
+    skos:prefLabel "Error Propagation Bias"@en .
+
+ns054:EthicalLLM skos:altLabel "Ethical Large Language Model"@en,
+        "constituitional AI"@en,
+        "value alignment"@en ;
+    skos:prefLabel "Ethical LLM"@en .
+
+ns054:EvaluationBias skos:prefLabel "Evaluation Bias"@en .
+
+ns054:EvolutionaryLLM skos:altLabel "Evolutionary Language Model"@en,
+        "evolutionary algorithms"@en,
+        "genetic programming"@en ;
+    skos:prefLabel "Evolutionary LLM"@en .
+
+ns054:ExclusionBias skos:prefLabel "Exclusion Bias"@en .
+
+ns054:ExplainableLLM skos:altLabel "Explainable Language Model"@en,
+        "XAI LLM"@en,
+        "interpretability"@en,
+        "model understanding"@en ;
+    skos:prefLabel "Explainable LLM"@en .
+
+ns054:ExponentialFunction skos:prefLabel "Exponential Function"@en .
+
+ns054:ExponentialSmoothingStateSpaceModel skos:altLabel "ETS"@en ;
+    skos:prefLabel "Exponential Smoothing State Space Model"@en .
+
+ns054:ExtremeLearningMachine skos:altLabel "ELM"@en ;
+    skos:prefLabel "Extreme Learning Machine"@en .
+
+ns054:FactoredLanguageModel skos:altLabel "Factorized Language Model"@en ;
+    skos:prefLabel "Factored Language Model"@en .
+
+ns054:FactorizedLLM skos:altLabel "Conditional masking"@en,
+        "Factorized Large Language Model"@en,
+        "Factorized Learning Assisted with Large Language Model"@en,
+        "Product of experts"@en ;
+    skos:prefLabel "Factorized LLM"@en .
+
+ns054:FeatureExtraction skos:altLabel "Attribute Extraction"@en,
+        "Feature Isolation"@en,
+        "Semantic embeddings"@en,
+        "Syntactic information"@en ;
+    skos:prefLabel "Feature Extraction"@en .
+
+ns054:FederatedLLM skos:altLabel "Federated Large Language Model"@en,
+        "decentralized training"@en,
+        "privacy-preserving"@en ;
+    skos:prefLabel "Federated LLM"@en .
+
+ns054:FederatedLearning skos:prefLabel "Federated Learning"@en .
+
+ns054:FeedbackLoopBias skos:prefLabel "Feedback Loop Bias"@en .
+
+ns054:FeedbackNetwork skos:altLabel "FBN"@en ;
+    skos:prefLabel "Feedback Network"@en .
+
+ns054:FixedEffectsModel skos:altLabel "FEM"@en ;
+    skos:prefLabel "Fixed Effects Model"@en .
+
+ns054:FlattenLayer skos:prefLabel "Flatten Layer"@en .
+
+ns054:FractionalMaxPool2DLayer skos:altLabel "FractionalMaxPool2D"@en ;
+    skos:prefLabel "FractionalMaxPool2D Layer"@en .
+
+ns054:FractionalMaxPool3DLayer skos:altLabel "FractionalMaxPool3D"@en ;
+    skos:prefLabel "FractionalMaxPool3D Layer"@en .
+
+ns054:FundingBias skos:prefLabel "Funding Bias"@en .
+
+ns054:GELUFunction skos:altLabel "GELU"@en,
+        "Gaussian Error Linear Unit"@en ;
+    skos:prefLabel "GELU Function"@en .
+
+ns054:GRUCellLayer skos:prefLabel "GRUCell Layer"@en .
+
+ns054:GRULayer skos:prefLabel "GRU Layer"@en .
+
+ns054:GatedRecurrentUnit skos:altLabel "GRU"@en ;
+    skos:prefLabel "Gated Recurrent Unit"@en .
+
+ns054:GaussianDropoutLayer skos:prefLabel "GaussianDropout Layer"@en .
+
+ns054:GaussianNoiseLayer skos:prefLabel "GaussianNoise Layer"@en .
+
+ns054:GeneralizedAutoregressiveConditionalHeteroskedasticity skos:altLabel "GARCH"@en ;
+    skos:prefLabel "Generalized Autoregressive Conditional Heteroskedasticity"@en .
+
+ns054:GeneralizedFewshotLearning skos:altLabel "GFSL"@en ;
+    skos:prefLabel "Generalized Few-shot Learning"@en .
+
+ns054:GeneralizedLinearModel skos:altLabel "GLM"@en ;
+    skos:prefLabel "Generalized Linear Model"@en .
+
+ns054:GenerativeAdversarialNetwork skos:altLabel "GAN"@en ;
+    skos:prefLabel "Generative Adversarial Network"@en .
+
+ns054:GenerativeAdversarialNetworkAugmentedLLM skos:altLabel "GAN-Large Language Model"@en,
+        "Generative Adversarial Network-Augmented Large Language Model"@en,
+        "adversarial training"@en,
+        "text generation"@en ;
+    skos:prefLabel "Generative Adversarial Network-Augmented LLM"@en .
+
+ns054:GenerativeCommonsenseLLM skos:altLabel "Generative Commonsense Large Language Model"@en,
+        "World Model"@en,
+        "causal modeling"@en,
+        "physical reasoning"@en ;
+    skos:prefLabel "Generative Commonsense LLM"@en .
+
+ns054:GenerativeLanguageInterface skos:altLabel "Interactive generation"@en ;
+    skos:prefLabel "Generative Language Interface"@en .
+
+ns054:GlobalAveragePooling1DLayer skos:altLabel "GlobalAvgPool1D"@en ;
+    skos:prefLabel "GlobalAveragePooling1D Layer"@en .
+
+ns054:GlobalAveragePooling2DLayer skos:altLabel "GlobalAvgPool2D"@en ;
+    skos:prefLabel "GlobalAveragePooling2D Layer"@en .
+
+ns054:GlobalAveragePooling3DLayer skos:altLabel "GlobalAvgPool3D"@en ;
+    skos:prefLabel "GlobalAveragePooling3D Layer"@en .
+
+ns054:GlobalMaxPooling1DLayer skos:altLabel "GlobalMaxPool1D"@en ;
+    skos:prefLabel "GlobalMaxPooling1D Layer"@en .
+
+ns054:GlobalMaxPooling2DLayer skos:altLabel "GlobalMaxPool2D"@en ;
+    skos:prefLabel "GlobalMaxPooling2D Layer"@en .
+
+ns054:GlobalMaxPooling3DLayer skos:altLabel "GlobalMaxPool3D"@en ;
+    skos:prefLabel "GlobalMaxPooling3D Layer"@en .
+
+ns054:GraphConvolutionalNetwork skos:altLabel "GCN"@en ;
+    skos:prefLabel "Graph Convolutional Network"@en .
+
+ns054:GraphConvolutionalPolicyNetwork skos:altLabel "GPCN"@en ;
+    skos:prefLabel "Graph Convolutional Policy Network"@en .
+
+ns054:GraphLanguageModel skos:altLabel "Graph LM"@en,
+        "Structured representations"@en ;
+    skos:prefLabel "Graph Language Model"@en .
+
+ns054:GroupBias skos:altLabel "In-group Favoritism"@en,
+        "In-group bias"@en,
+        "In-group preference"@en,
+        "In-group–out-group Bias"@en,
+        "Intergroup bias"@en ;
+    skos:prefLabel "Group Bias"@en .
+
+ns054:GroupNormLayer skos:altLabel "GroupNorm"@en ;
+    skos:prefLabel "GroupNorm Layer"@en .
+
+ns054:GroupthinkBias skos:altLabel "Groupthink"@en ;
+    skos:prefLabel "Groupthink Bias"@en .
+
+ns054:HardSigmoidFunction skos:prefLabel "Hard Sigmoid Function"@en .
+
+ns054:HashingLayer skos:prefLabel "Hashing Layer"@en .
+
+ns054:HiddenLayer skos:prefLabel "Hidden Layer"@en .
+
+ns054:HierarchicalClassification skos:prefLabel "Hierarchical Classification"@en .
+
+ns054:HierarchicalClustering skos:altLabel "HCL"@en ;
+    skos:prefLabel "Hierarchical Clustering"@en .
+
+ns054:HierarchicalLanguageModel skos:altLabel "Hierarchical LM"@en,
+        "multi-scale representations"@en ;
+    skos:prefLabel "Hierarchical Language Model"@en .
+
+ns054:HistoricalBias skos:prefLabel "Historical Bias"@en .
+
+ns054:HopfieldNetwork skos:altLabel "HN"@en,
+        "Ising model of a neural network"@en,
+        "Ising–Lenz–Little model"@en ;
+    skos:prefLabel "Hopfield Network"@en .
+
+ns054:HostileAttributionBias skos:prefLabel "Hostile Attribution Bias"@en .
+
+ns054:HumanBias skos:prefLabel "Human Bias"@en .
+
+ns054:HumanReportingBias skos:prefLabel "Human Reporting Bias"@en .
+
+ns054:ImageAugmentationLayer skos:prefLabel "Image Augmentation Layer"@en .
+
+ns054:ImagePreprocessingLayer skos:prefLabel "Image Preprocessing Layer"@en .
+
+ns054:ImplicitBias skos:altLabel "Confirmatory Bias"@en ;
+    skos:prefLabel "Implicit Bias"@en .
+
+ns054:ImplicitLanguageModel skos:altLabel "Energy-based models"@en,
+        "Implicit LM"@en,
+        "Token-level scoring"@en ;
+    skos:prefLabel "Implicit Language Model"@en .
+
+ns054:IncremenetalFewshotLearning skos:altLabel "IFSL"@en ;
+    skos:prefLabel "Incremenetal Few-shot Learning"@en .
+
+ns054:IndividualBias skos:prefLabel "Individual Bias"@en .
+
+ns054:InheritedBias skos:prefLabel "Inherited Bias"@en .
+
+ns054:InputLayer skos:prefLabel "Input Layer"@en .
+
+ns054:InputLayerLayer skos:prefLabel "InputLayer Layer"@en .
+
+ns054:InputSpecLayer skos:prefLabel "InputSpec Layer"@en .
+
+ns054:InstanceNorm1DLayer skos:altLabel "InstanceNorm1D"@en ;
+    skos:prefLabel "InstanceNorm1D Layer"@en .
+
+ns054:InstanceNorm2D skos:prefLabel "InstanceNorm2D"@en .
+
+ns054:InstanceNorm3DLayer skos:altLabel "InstanceNorm3D"@en ;
+    skos:prefLabel "InstanceNorm3D Layer"@en .
+
+ns054:InstitutionalBias skos:prefLabel "Institutional Bias"@en .
+
+ns054:InstructionTunedLLM skos:altLabel "Instruction-Tuned Large Language Model"@en,
+        "constitutional AI"@en,
+        "natural language instructions"@en ;
+    skos:prefLabel "Instruction-Tuned LLM"@en .
+
+ns054:IntegerLookupLayer skos:prefLabel "IntegerLookup Layer"@en .
+
+ns054:InterpretationBias skos:prefLabel "Interpretation Bias"@en .
+
+ns054:KernelLayer skos:prefLabel "Kernel Layer"@en .
+
+ns054:KnearestNeighborAlgorithm skos:altLabel "K-NN"@en,
+        "KNN"@en ;
+    skos:prefLabel "K-nearest Neighbor Algorithm"@en .
+
+ns054:KnearestNeighborClassificationAlgorithm skos:altLabel "K-NN Classification"@en,
+        "KNN Classification"@en ;
+    skos:prefLabel "K-nearest Neighbor Classification Algorithm"@en .
+
+ns054:KnearestNeighborRegressionAlgorithm skos:altLabel "K-NN Regression"@en,
+        "KNN Regression"@en ;
+    skos:prefLabel "K-nearest Neighbor Regression Algorithm"@en .
+
+ns054:KnowledgeGroundedLLM skos:altLabel "Knowledge-Grounded Large Language Model"@en,
+        "factual grounding"@en,
+        "knowledge integration"@en ;
+    skos:prefLabel "Knowledge-Grounded LLM"@en .
+
+ns054:KnowledgeTransfer skos:altLabel "Adaptation"@en,
+        "Inductive Transfer"@en,
+        "Pretrained models"@en ;
+    skos:prefLabel "Knowledge Transfer"@en .
+
+ns054:KohonenNetwork skos:altLabel "KN"@en,
+        "SOFM"@en,
+        "SOM"@en,
+        "Self-Organizing Feature Map"@en,
+        "Self-Organizing Map"@en ;
+    skos:prefLabel "Kohonen Network"@en .
+
+ns054:LPPool1DLayer skos:altLabel "LPPool1D"@en ;
+    skos:prefLabel "LPPool1D Layer"@en .
+
+ns054:LPPool2DLayer skos:altLabel "LPPool2D"@en ;
+    skos:prefLabel "LPPool2D Layer"@en .
+
+ns054:LSTMCellLayer skos:prefLabel "LSTMCell Layer"@en .
+
+ns054:LSTMLayer skos:prefLabel "LSTM Layer"@en .
+
+ns054:LambdaLayer skos:prefLabel "Lambda Layer"@en .
+
+ns054:LanguageInterfaceLLM skos:altLabel "Interactive learning"@en ;
+    skos:prefLabel "Language Interface LLM"@en .
+
+ns054:LanguageModel skos:prefLabel "Language Model"@en .
+
+ns054:LargeLanguageModel skos:altLabel "LLM"@en ;
+    skos:prefLabel "Large Language Model"@en .
+
+ns054:LassoRegression skos:prefLabel "Lasso Regression"@en .
+
+ns054:Layer skos:prefLabel "Layer"@en .
+
+ns054:LayerLayer skos:prefLabel "Layer Layer"@en .
+
+ns054:LayerNormLayer skos:altLabel "LayerNorm"@en ;
+    skos:prefLabel "LayerNorm Layer"@en .
+
+ns054:LayerNormalizationLayer skos:prefLabel "LayerNormalization Layer"@en .
+
+ns054:LazyBatchNorm1DLayer skos:altLabel "LazyBatchNorm1D"@en ;
+    skos:prefLabel "LazyBatchNorm1D Layer"@en .
+
+ns054:LazyBatchNorm2DLayer skos:altLabel "LazyBatchNorm2D"@en ;
+    skos:prefLabel "LazyBatchNorm2D Layer"@en .
+
+ns054:LazyBatchNorm3DLayer skos:altLabel "LazyBatchNorm3D"@en ;
+    skos:prefLabel "LazyBatchNorm3D Layer"@en .
+
+ns054:LazyInstanceNorm1DLayer skos:altLabel "LazyInstanceNorm1D"@en ;
+    skos:prefLabel "LazyInstanceNorm1D Layer"@en .
+
+ns054:LazyInstanceNorm2DLayer skos:altLabel "LazyInstanceNorm2D"@en ;
+    skos:prefLabel "LazyInstanceNorm2D Layer"@en .
+
+ns054:LazyInstanceNorm3DLayer skos:altLabel "LazyInstanceNorm3D"@en ;
+    skos:prefLabel "LazyInstanceNorm3D Layer"@en .
+
+ns054:LeakyReLULayer skos:prefLabel "LeakyReLU Layer"@en .
+
+ns054:LeastsquaresAnalysis skos:prefLabel "Least-squares Analysis"@en .
+
+ns054:LifelongLearningLLM skos:altLabel "Catastrophic forgetting"@en,
+        "Continual Learning LLM"@en,
+        "Forever Learning"@en,
+        "Plasticity-Stability balance"@en ;
+    skos:prefLabel "Lifelong Learning LLM"@en .
+
+ns054:LinearFunction skos:prefLabel "Linear Function"@en .
+
+ns054:LinearRegression skos:prefLabel "Linear Regression"@en .
+
+ns054:LinkingBias skos:prefLabel "Linking Bias"@en .
+
+ns054:LiquidStateMachineNetwork skos:altLabel "LSM"@en ;
+    skos:prefLabel "Liquid State Machine Network"@en .
+
+ns054:LocalResponseNormLayer skos:altLabel "LocalResponseNorm"@en ;
+    skos:prefLabel "LocalResponseNorm Layer"@en .
+
+ns054:LocallyConnected1DLayer skos:prefLabel "LocallyConnected1D Layer"@en .
+
+ns054:LocallyConnected2DLayer skos:prefLabel "LocallyConnected2D Layer"@en .
+
+ns054:LocallyconnectedLayer skos:prefLabel "Locally-connected Layer"@en .
+
+ns054:LogisticRegression skos:prefLabel "Logistic Regression"@en .
+
+ns054:LongShortTermMemory skos:altLabel "LSTM"@en ;
+    skos:prefLabel "Long Short Term Memory"@en .
+
+ns054:LossOfSituationalAwarenessBias skos:prefLabel "Loss Of Situational Awareness Bias"@en .
+
+ns054:LowResourceLLM skos:altLabel "Low-Resource Language Model"@en,
+        "low-resource languages"@en,
+        "resource-efficient"@en ;
+    skos:prefLabel "Low-Resource LLM"@en .
+
+ns054:MachineLearningTask skos:altLabel "Machine Learning"@en ;
+    skos:prefLabel "Machine Learning Task"@en .
+
+ns054:ManifoldLearning skos:prefLabel "Manifold Learning"@en .
+
+ns054:MarkovChain skos:altLabel "MC"@en,
+        "MP"@en,
+        "Markov Process"@en ;
+    skos:prefLabel "Markov Chain"@en .
+
+ns054:MaskedLanguageModel skos:altLabel "bidirectional encoder"@en,
+        "denoising autoencoder"@en ;
+    skos:prefLabel "Masked Language Model"@en .
+
+ns054:MaskingLayer skos:prefLabel "Masking Layer"@en .
+
+ns054:MatchedInputOutputLayer skos:prefLabel "Matched Input-Output Layer"@en .
+
+ns054:MathematicalFunction skos:prefLabel "Mathematical Function"@en .
+
+ns054:MaxPooling1DLayer skos:altLabel "MaxPool1D"@en,
+        "MaxPooling1D"@en ;
+    skos:prefLabel "MaxPooling1D Layer"@en .
+
+ns054:MaxPooling2DLayer skos:altLabel "MaxPool2D"@en,
+        "MaxPooling2D"@en ;
+    skos:prefLabel "MaxPooling2D Layer"@en .
+
+ns054:MaxPooling3DLayer skos:altLabel "MaxPool3D"@en,
+        "MaxPooling3D"@en ;
+    skos:prefLabel "MaxPooling3D Layer"@en .
+
+ns054:MaxUnpool1DLayer skos:altLabel "MaxUnpool1D"@en ;
+    skos:prefLabel "MaxUnpool1D Layer"@en .
+
+ns054:MaxUnpool2DLayer skos:altLabel "MaxUnpool2D"@en ;
+    skos:prefLabel "MaxUnpool2D Layer"@en .
+
+ns054:MaxUnpool3DLayer skos:altLabel "MaxUnpool3D"@en ;
+    skos:prefLabel "MaxUnpool3D Layer"@en .
+
+ns054:MaximumLayer skos:prefLabel "Maximum Layer"@en .
+
+ns054:MeasurementBias skos:prefLabel "Measurement Bias"@en .
+
+ns054:MemoryAugmentedLLM skos:altLabel "Memory-Augmented Large Language Model"@en,
+        "external memory"@en ;
+    skos:prefLabel "Memory-Augmented LLM"@en .
+
+ns054:MemoryCellLayer skos:prefLabel "Memory Cell Layer"@en .
+
+ns054:MergingLayer skos:prefLabel "Merging Layer"@en .
+
+ns054:MetaLearning skos:prefLabel "Meta-Learning"@en .
+
+ns054:MetaLearningLLM skos:altLabel "Meta-Learning Large Language Model"@en,
+        "few-shot adaptation"@en,
+        "learning to learn"@en ;
+    skos:prefLabel "Meta-Learning LLM"@en .
+
+ns054:MetricLearning skos:altLabel "Distance Metric Learning"@en ;
+    skos:prefLabel "Metric Learning"@en .
+
+ns054:MinimumLayer skos:prefLabel "Minimum Layer"@en .
+
+ns054:MixtureofExpertsLLM skos:altLabel "Mixture-of-Experts Large Language Model"@en,
+        "MoE Large Language Model"@en,
+        "conditional computation"@en,
+        "model parallelism"@en ;
+    skos:prefLabel "Mixture-of-Experts LLM"@en .
+
+ns054:ModeConfusionBias skos:prefLabel "Mode Confusion Bias"@en .
+
+ns054:Model skos:altLabel "Model"@en ;
+    skos:prefLabel "Model (aio)"@en .
+
+ns054:ModelSelectionBias skos:prefLabel "Model Selection Bias"@en .
+
+ns054:ModularLLM skos:altLabel "Modular Large Language Model"@en,
+        "component skills"@en,
+        "skill composition"@en ;
+    skos:prefLabel "Modular LLM"@en .
+
+ns054:ModularLanguageModel skos:altLabel "Modular LM"@en ;
+    skos:prefLabel "Modular Language Model"@en .
+
+ns054:MultiHeadAttentionLayer skos:prefLabel "MultiHeadAttention Layer"@en .
+
+ns054:MultiTaskLLM skos:altLabel "Multi-Task Large Language Model"@en,
+        "transfer learning"@en ;
+    skos:prefLabel "Multi-Task LLM"@en .
+
+ns054:MulticlassClassification skos:altLabel "Multinomial Classification"@en ;
+    skos:prefLabel "Multiclass Classification"@en .
+
+ns054:MultidimensionalScaling skos:altLabel "MDS"@en ;
+    skos:prefLabel "Multidimensional Scaling"@en .
+
+ns054:MultilingualLLM skos:altLabel "Multilingual Large Language Model"@en,
+        "cross-lingual transfer"@en ;
+    skos:prefLabel "Multilingual LLM"@en .
+
+ns054:MultimodalDeepLearning skos:prefLabel "Multimodal Deep Learning"@en .
+
+ns054:MultimodalFusionLLM skos:altLabel "cross-modal grounding"@en ;
+    skos:prefLabel "Multimodal Fusion LLM"@en .
+
+ns054:MultimodalLLM skos:altLabel "Multimodal Large Language Model"@en,
+        "cross-modal grounding"@en ;
+    skos:prefLabel "Multimodal LLM"@en .
+
+ns054:MultimodalLanguageModel skos:altLabel "Mulimodal LM"@en ;
+    skos:prefLabel "Multimodal Language Model"@en .
+
+ns054:MultimodalLearning skos:prefLabel "Multimodal Learning"@en .
+
+ns054:MultimodalPromptbasedLanguageModel skos:prefLabel "Multimodal Prompt-based Language Model"@en .
+
+ns054:MultimodalTransformer skos:altLabel "unified encoder"@en,
+        "vision-language model"@en ;
+    skos:prefLabel "Multimodal Transformer"@en .
+
+ns054:MultiplyLayer skos:prefLabel "Multiply Layer"@en .
+
+ns054:NaturalLanguageProcessing skos:altLabel "NLP"@en ;
+    skos:prefLabel "Natural Language Processing"@en .
+
+ns054:Network skos:prefLabel "Network"@en .
+
+ns054:NeuralTuringMachineNetwork skos:altLabel "NTM"@en ;
+    skos:prefLabel "Neural Turing Machine Network"@en .
+
+ns054:NeuroSymbolicLLM skos:altLabel "Neuro-Symbolic Large Language Model"@en,
+        "knowledge reasoning"@en,
+        "symbolic grounding"@en ;
+    skos:prefLabel "Neuro-Symbolic LLM"@en .
+
+ns054:NoiseDenseLayer skos:prefLabel "Noise Dense Layer"@en .
+
+ns054:NoisyInputLayer skos:prefLabel "Noisy Input Layer"@en .
+
+ns054:Normalization skos:prefLabel "Normalization"@en .
+
+ns054:NormalizationLayer skos:prefLabel "Normalization Layer"@en .
+
+ns054:NumericalFeaturesPreprocessingLayer skos:prefLabel "Numerical Features Preprocessing Layer"@en .
+
+ns054:OneshotLearning skos:altLabel "OSL"@en ;
+    skos:prefLabel "One-shot Learning"@en .
+
+ns054:OrdinalLLM skos:altLabel "Ordinal Large Language Model"@en,
+        "preference modeling"@en,
+        "ranking"@en ;
+    skos:prefLabel "Ordinal LLM"@en .
+
+ns054:OutputLayer skos:prefLabel "Output Layer"@en .
+
+ns054:PReLULayer skos:prefLabel "PReLU Layer"@en .
+
+ns054:Perceptron skos:altLabel "FFN"@en,
+        "Feed-Forward Network"@en,
+        "SLP"@en,
+        "Single Layer Perceptron"@en ;
+    skos:prefLabel "Perceptron"@en .
+
+ns054:PermuteLayer skos:prefLabel "Permute Layer"@en .
+
+ns054:PersonalizedLLM skos:altLabel "Personalized Large Language Model"@en,
+        "user adaptation LLM"@en ;
+    skos:prefLabel "Personalized LLM"@en .
+
+ns054:PolicyLayer skos:prefLabel "Policy Layer"@en .
+
+ns054:PoolingLayer skos:prefLabel "Pooling Layer"@en .
+
+ns054:PopularityBias skos:prefLabel "Popularity Bias"@en .
+
+ns054:PopulationBias skos:prefLabel "Population Bias"@en .
+
+ns054:Preprocessing skos:prefLabel "Preprocessing"@en .
+
+ns054:PreprocessingLayer skos:prefLabel "Preprocessing Layer"@en .
+
+ns054:PresentationBias skos:prefLabel "Presentation Bias"@en .
+
+ns054:PrincipalComponentAnalysis skos:altLabel "PCA"@en ;
+    skos:prefLabel "Principal Component Analysis"@en .
+
+ns054:ProbabilisticGraphicalModel skos:altLabel "Graphical Model"@en,
+        "PGM"@en,
+        "Structure Probabilistic Model"@en ;
+    skos:prefLabel "Probabilistic Graphical Model"@en .
+
+ns054:ProbabilisticHiddenLayer skos:prefLabel "Probabilistic Hidden Layer"@en .
+
+ns054:ProbabilisticTopicModel skos:prefLabel "Probabilistic Topic Model"@en .
+
+ns054:ProcessingBias skos:altLabel "Validation Bias"@en ;
+    skos:prefLabel "Processing Bias"@en .
+
+ns054:PromptbasedFineTuningLLM skos:altLabel "Prompt-based Fine-Tuning Large Language Model"@en,
+        "Prompt-tuned Large Language Model"@en,
+        "few-shot learning"@en,
+        "in-context learning"@en ;
+    skos:prefLabel "Prompt-based Fine-Tuning LLM"@en .
+
+ns054:ProportionalHazardsModel skos:prefLabel "Proportional Hazards Model"@en .
+
+ns054:RNNLayer skos:prefLabel "RNN Layer"@en .
+
+ns054:RadialBasisNetwork skos:altLabel "RBFN"@en,
+        "RBN"@en,
+        "Radial Basis Function Network"@en ;
+    skos:prefLabel "Radial Basis Network"@en .
+
+ns054:RandomBrightnessLayer skos:prefLabel "RandomBrightness Layer"@en .
+
+ns054:RandomContrastLayer skos:prefLabel "RandomContrast Layer"@en .
+
+ns054:RandomCropLayer skos:prefLabel "RandomCrop Layer"@en .
+
+ns054:RandomEffectsModel skos:altLabel "REM"@en ;
+    skos:prefLabel "Random Effects Model"@en .
+
+ns054:RandomFlipLayer skos:prefLabel "RandomFlip Layer"@en .
+
+ns054:RandomForest skos:prefLabel "Random Forest"@en .
+
+ns054:RandomHeightLayer skos:prefLabel "RandomHeight Layer"@en .
+
+ns054:RandomRotationLayer skos:prefLabel "RandomRotation Layer"@en .
+
+ns054:RandomTranslationLayer skos:prefLabel "RandomTranslation Layer"@en .
+
+ns054:RandomWidthLayer skos:prefLabel "RandomWidth Layer"@en .
+
+ns054:RandomZoomLayer skos:prefLabel "RandomZoom Layer"@en .
+
+ns054:RankingBias skos:prefLabel "Ranking Bias"@en .
+
+ns054:RashomonEffectBias skos:altLabel "Rashomon Effect"@en,
+        "Rashomon Principle"@en ;
+    skos:prefLabel "Rashomon Effect Bias"@en .
+
+ns054:ReLUFunction skos:altLabel "ReLU"@en,
+        "Rectified Linear Unit"@en ;
+    skos:prefLabel "ReLU Function"@en .
+
+ns054:ReLULayer skos:prefLabel "ReLU Layer"@en .
+
+ns054:ReasoningLLM skos:altLabel "Rational Large Language Model"@en,
+        "Reasoning Large Language Model"@en,
+        "logical inferences"@en,
+        "reasoning"@en ;
+    skos:prefLabel "Reasoning LLM"@en .
+
+ns054:RecurrentLayer skos:prefLabel "Recurrent Layer"@en .
+
+ns054:RecurrentNeuralNetwork skos:altLabel "RN"@en,
+        "RecNN"@en,
+        "Recurrent Network"@en ;
+    skos:prefLabel "Recurrent Neural Network"@en .
+
+ns054:RecursiveLLM skos:altLabel "Recursive Large Language Model"@en,
+        "Self-Attending Large Language Model"@en,
+        "iterative refinement"@en,
+        "self-attention"@en ;
+    skos:prefLabel "Recursive LLM"@en .
+
+ns054:RecursiveLanguageModel skos:altLabel "Compositional generalization"@en,
+        "RLM"@en ;
+    skos:prefLabel "Recursive Language Model"@en .
+
+ns054:RecursiveNeuralNetwork skos:altLabel "RecuNN"@en,
+        "RvNN"@en ;
+    skos:prefLabel "Recursive Neural Network"@en .
+
+ns054:RegressionAnalysis skos:altLabel "Regression analysis"@en,
+        "Regression model"@en ;
+    skos:prefLabel "Regression Analysis"@en .
+
+ns054:RegularizationLayer skos:prefLabel "Regularization Layer"@en .
+
+ns054:ReinforcementLearning skos:prefLabel "Reinforcement Learning"@en .
+
+ns054:ReinforcementLearningLLM skos:altLabel "RL-Large Language Model"@en,
+        "Reinforcement Learning Large Language Model"@en,
+        "decision transformers"@en,
+        "reward modeling"@en ;
+    skos:prefLabel "Reinforcement Learning LLM"@en .
+
+ns054:RepeatVectorLayer skos:prefLabel "RepeatVector Layer"@en .
+
+ns054:RepresentationBias skos:prefLabel "Representation Bias"@en .
+
+ns054:RepresentationLearning skos:altLabel "Feature Learning"@en ;
+    skos:prefLabel "Representation Learning"@en .
+
+ns054:RescalingLayer skos:prefLabel "Rescaling Layer"@en .
+
+ns054:ReshapeLayer skos:prefLabel "Reshape Layer"@en .
+
+ns054:ReshapingLayer skos:altLabel "Reshape Layer"@en ;
+    skos:prefLabel "Reshaping Layer"@en .
+
+ns054:ResidualNeuralNetwork skos:altLabel "DRN"@en,
+        "Deep Residual Network"@en,
+        "ResNN"@en,
+        "ResNet"@en ;
+    skos:prefLabel "Residual Neural Network"@en .
+
+ns054:ResizingLayer skos:prefLabel "Resizing Layer"@en .
+
+ns054:RestrictedBoltzmannMachine skos:altLabel "RBM"@en ;
+    skos:prefLabel "Restricted Boltzmann Machine"@en .
+
+ns054:RetrievalAugmentedLLM skos:altLabel "Retrieval-Augmented Large Language Model"@en,
+        "knowledge grounding"@en,
+        "open-book question answering"@en ;
+    skos:prefLabel "Retrieval-Augmented LLM"@en .
+
+ns054:RidgeRegression skos:prefLabel "Ridge Regression"@en .
+
+ns054:SELUFunction skos:altLabel "SELU"@en,
+        "Scaled Exponential Linear Unit"@en ;
+    skos:prefLabel "SELU Function"@en .
+
+ns054:SeasonalAutoregressiveIntegratedMovingAverage skos:altLabel "SARIMA"@en ;
+    skos:prefLabel "Seasonal Autoregressive Integrated Moving-Average"@en .
+
+ns054:SelectionAndSamplingBias skos:altLabel "Sampling Bias"@en,
+        "Selection Bias"@en,
+        "Selection Effect"@en ;
+    skos:prefLabel "Selection And Sampling Bias"@en .
+
+ns054:SelectiveAdherenceBias skos:prefLabel "Selective Adherence Bias"@en .
+
+ns054:SelfSupervisedLLM skos:altLabel "Pretext tasks"@en ;
+    skos:prefLabel "Self-Supervised LLM"@en .
+
+ns054:SelfsupervisedLearning skos:prefLabel "Self-supervised Learning"@en .
+
+ns054:SemiSupervisedLLM skos:altLabel "Semi-Supervised Large Language Model"@en,
+        "self-training"@en ;
+    skos:prefLabel "Semi-Supervised LLM"@en .
+
+ns054:SeparableConvolution1DLayer skos:altLabel "SeparableConv1D Layer"@en ;
+    skos:prefLabel "SeparableConvolution1D Layer"@en .
+
+ns054:SeparableConvolution2DLayer skos:altLabel "SeparableConv2D Layer"@en ;
+    skos:prefLabel "SeparableConvolution2D Layer"@en .
+
+ns054:SigmoidFunction skos:altLabel "tore"@en ;
+    skos:prefLabel "Sigmoid Function"@en .
+
+ns054:SimpleRNNCellLayer skos:prefLabel "SimpleRNNCell Layer"@en .
+
+ns054:SimpleRNNLayer skos:prefLabel "SimpleRNN Layer"@en .
+
+ns054:SimponsParadoxBias skos:altLabel "Simpson's Paradox"@en ;
+    skos:prefLabel "Simpon's Paradox Bias"@en .
+
+ns054:SocietalBias skos:prefLabel "Societal Bias"@en .
+
+ns054:SoftmaxFunction skos:prefLabel "Softmax Function"@en .
+
+ns054:SoftmaxLayer skos:prefLabel "Softmax Layer"@en .
+
+ns054:SoftplusFunction skos:prefLabel "Softplus Function"@en .
+
+ns054:SoftsignFunction skos:prefLabel "Softsign Function"@en .
+
+ns054:SparseAutoEncoder skos:altLabel "SAE"@en,
+        "Sparse AE"@en,
+        "Sparse Autoencoder"@en ;
+    skos:prefLabel "Sparse Auto Encoder"@en .
+
+ns054:SparseLLM skos:altLabel "Sparse Large Language Model"@en,
+        "model compression"@en,
+        "parameter efficiency"@en ;
+    skos:prefLabel "Sparse LLM"@en .
+
+ns054:SparseLearning skos:altLabel "Sparse coding"@en,
+        "Sparse dictionary Learning"@en ;
+    skos:prefLabel "Sparse Learning"@en .
+
+ns054:SpatialDropout1DLayer skos:prefLabel "SpatialDropout1D Layer"@en .
+
+ns054:SpatialDropout2DLayer skos:prefLabel "SpatialDropout2D Layer"@en .
+
+ns054:SpatialDropout3DLayer skos:prefLabel "SpatialDropout3D Layer"@en .
+
+ns054:SpatialRegression skos:prefLabel "Spatial Regression"@en .
+
+ns054:SpikingHiddenLayer skos:prefLabel "Spiking Hidden Layer"@en .
+
+ns054:StackedRNNCellsLayer skos:prefLabel "StackedRNNCells Layer"@en .
+
+ns054:StreetlightEffectBias skos:altLabel "Streetlight Effect"@en ;
+    skos:prefLabel "Streetlight Effect Bias"@en .
+
+ns054:StringLookupLayer skos:prefLabel "StringLookup Layer"@en .
+
+ns054:SubtractLayer skos:prefLabel "Subtract Layer"@en .
+
+ns054:SubwordSegmentation skos:altLabel "Byte Pair Encoding"@en,
+        "Fragmentation"@en,
+        "Part-word Division"@en,
+        "SentencePiece"@en ;
+    skos:prefLabel "Subword Segmentation"@en .
+
+ns054:SunkCostFallacyBias skos:altLabel "Sunk Cost Fallacy"@en ;
+    skos:prefLabel "Sunk Cost Fallacy Bias"@en .
+
+ns054:SupervisedBiclustering skos:altLabel "Supervised Block Clustering"@en,
+        "Supervised Co-clustering"@en,
+        "Supervised Joint Clustering"@en,
+        "Supervised Two-mode Clustering"@en,
+        "Supervised Two-way Clustering"@en ;
+    skos:prefLabel "Supervised Biclustering"@en .
+
+ns054:SupervisedClustering skos:altLabel "Supervised Cluster Analysis"@en ;
+    skos:prefLabel "Supervised Clustering"@en .
+
+ns054:SupervisedLearning skos:prefLabel "Supervised Learning"@en .
+
+ns054:SupportVectorMachine skos:altLabel "SVM"@en,
+        "SVN"@en,
+        "Supper Vector Network"@en ;
+    skos:prefLabel "Support Vector Machine"@en .
+
+ns054:SurvivalAnalysis skos:prefLabel "Survival Analysis"@en .
+
+ns054:SurvivorshipBias skos:prefLabel "Survivorship Bias"@en .
+
+ns054:SwishFunction skos:prefLabel "Swish Function"@en .
+
+ns054:SymmetricallyConnectedNetwork skos:altLabel "SCN"@en ;
+    skos:prefLabel "Symmetrically Connected Network"@en .
+
+ns054:SyncBatchNormLayer skos:altLabel "SyncBatchNorm"@en ;
+    skos:prefLabel "SyncBatchNorm Layer"@en .
+
+ns054:SystemicBias skos:prefLabel "Systemic Bias"@en .
+
+ns054:TanhFunction skos:altLabel "hyperbolic tangent"@en ;
+    skos:prefLabel "Tanh Function"@en .
+
+ns054:TemporalBias skos:prefLabel "Temporal Bias"@en .
+
+ns054:TextPreprocessingLayer skos:prefLabel "Text Preprocessing Layer"@en .
+
+ns054:TextVectorizationLayer skos:prefLabel "TextVectorization Layer"@en .
+
+ns054:ThresholdAutoregressive skos:altLabel "TAR"@en ;
+    skos:prefLabel "Threshold Autoregressive"@en .
+
+ns054:ThresholdedReLULayer skos:prefLabel "ThresholdedReLU Layer"@en .
+
+ns054:TimeDistributedLayer skos:prefLabel "TimeDistributed Layer"@en .
+
+ns054:TimeSeriesAnalysis skos:prefLabel "Time Series Analysis"@en .
+
+ns054:TimeSeriesForecasting skos:prefLabel "Time Series Forecasting"@en .
+
+ns054:Tokenization skos:altLabel "Lexical Analysis"@en,
+        "Text Segmentation"@en ;
+    skos:prefLabel "Tokenization"@en .
+
+ns054:TrainingStrategy skos:altLabel "Instructional Methods"@en,
+        "Learning Techniques"@en ;
+    skos:prefLabel "TrainingStrategy"@en .
+
+ns054:TransferLearning skos:prefLabel "Transfer Learning"@en .
+
+ns054:TransferLearningLLM skos:altLabel "Transfer LLM"@en,
+        "transfer learning"@en ;
+    skos:prefLabel "Transfer Learning LLM"@en .
+
+ns054:TransformerLLM skos:altLabel "Transformer Large Language Model"@en ;
+    skos:prefLabel "Transformer LLM"@en .
+
+ns054:TransformerLanguageModel skos:altLabel "Transformer LM"@en ;
+    skos:prefLabel "Transformer Language Model"@en .
+
+ns054:TransformerNetwork skos:prefLabel "Transformer Network"@en .
+
+ns054:UncertaintyBias skos:prefLabel "Uncertainty Bias"@en .
+
+ns054:UnitNormalizationLayer skos:prefLabel "UnitNormalization Layer"@en .
+
+ns054:UnsupervisedBiclustering skos:altLabel "Unsupervised Block Clustering"@en,
+        "Unsupervised Co-clustering"@en,
+        "Unsupervised Joint Clustering"@en,
+        "Unsupervised Two-mode Clustering"@en,
+        "Unsupervised Two-way Clustering"@en ;
+    skos:prefLabel "Unsupervised Biclustering"@en .
+
+ns054:UnsupervisedClustering skos:altLabel "Unsupervised Cluster Analysis"@en ;
+    skos:prefLabel "Unsupervised Clustering"@en .
+
+ns054:UnsupervisedLLM skos:altLabel "Unsupervised Large Language Model"@en,
+        "self-supervised"@en ;
+    skos:prefLabel "Unsupervised LLM"@en .
+
+ns054:UnsupervisedLearning skos:prefLabel "Unsupervised Learning"@en .
+
+ns054:UnsupervisedPretrainedNetwork skos:altLabel "UPN"@en ;
+    skos:prefLabel "Unsupervised Pretrained Network"@en .
+
+ns054:UpSampling1DLayer skos:prefLabel "UpSampling1D Layer"@en .
+
+ns054:UpSampling2DLayer skos:prefLabel "UpSampling2D Layer"@en .
+
+ns054:UpSampling3DLayer skos:prefLabel "UpSampling3D Layer"@en .
+
+ns054:UseAndInterpretationBias skos:altLabel "Interpretive Bias"@en ;
+    skos:prefLabel "Use And Interpretation Bias"@en .
+
+ns054:UserInteractionBias skos:prefLabel "User Interaction Bias"@en .
+
+ns054:VariationalAutoEncoder skos:altLabel "VAE"@en ;
+    skos:prefLabel "Variational Auto Encoder"@en .
+
+ns054:VectorAutoregression skos:altLabel "VAR"@en ;
+    skos:prefLabel "Vector Autoregression"@en .
+
+ns054:VocabularyReduction skos:altLabel "Lexical Simplification"@en,
+        "Lexicon Pruning"@en,
+        "Vocabulary Condensation"@en ;
+    skos:prefLabel "Vocabulary Reduction"@en .
+
+ns054:WeightedLayer skos:prefLabel "Weighted Layer"@en .
+
+ns054:WrapperLayer skos:prefLabel "Wrapper Layer"@en .
+
+ns054:ZeroPadding1DLayer skos:prefLabel "ZeroPadding1D Layer"@en .
+
+ns054:ZeroPadding2DLayer skos:prefLabel "ZeroPadding2D Layer"@en .
+
+ns054:ZeroPadding3DLayer skos:prefLabel "ZeroPadding3D Layer"@en .
+
+ns054:ZeroShotLearningLLM skos:altLabel "Zero-Shot LLM"@en,
+        "zero-shot learning"@en ;
+    skos:prefLabel "Zero-Shot Learning LLM"@en .
+
+ns054:ZeroshotLearning skos:altLabel "ZSL"@en ;
+    skos:prefLabel "Zero-shot Learning"@en .
+
+ns054:node2vec skos:altLabel "N2V"@en ;
+    skos:prefLabel "node2vec"@en .
+
+ns054:node2vecCBOW skos:altLabel "CBOW"@en,
+        "N2V-CBOW"@en ;
+    skos:prefLabel "node2vec-CBOW"@en .
+
+ns054:node2vecSkipGram skos:altLabel "N2V-SkipGram"@en,
+        "SkipGram"@en ;
+    skos:prefLabel "node2vec-SkipGram"@en .
+
+ns054:tDistributedStochasticNeighborembedding skos:altLabel "t-SNE"@en,
+        "tSNE"@en ;
+    skos:prefLabel "t-Distributed Stochastic Neighbor embedding"@en .
+
+ns054:word2vec skos:altLabel "W2V"@en ;
+    skos:prefLabel "word2vec"@en .
+
+ns054:word2vecCBOW skos:altLabel "CBOW"@en,
+        "W2V-CBOW"@en ;
+    skos:prefLabel "word2vec-CBOW"@en .
+
+ns054:word2vecSkipGram skos:altLabel "SkipGram"@en,
+        "W2V-SkipGram"@en ;
+    skos:prefLabel "word2vec-SkipGram"@en .

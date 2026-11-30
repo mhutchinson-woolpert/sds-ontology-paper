@@ -1,0 +1,35 @@
+all_gates_passed: true
+datatype_properties_with_domain_and_range: 11
+horizontal_ontology_name: coastal_remote_sensing
+input_source_hashes:
+  aio:
+  - - reference-ontologies/aio-full.owl
+    - 1733b27c8eed0ae3964fc12cf0fa5a5ab61c02301c791573fb717b68c017c5ff
+  coastal_sds:
+  - - artifacts/releases/release-v2.2.0.json
+    - c3f64657dd92e4b7a76b0530859122fc8abd9db54219fffdaab9b64fe11d8285
+  mlschema:
+  - - reference-ontologies/MLSchema.ttl
+    - 5eb9572cde53e362f74113b9292f07a9d9ad115d811341489fa00dba4dd0f35e
+  sweet:
+  - - reference-ontologies/sweetAll.ttl
+    - 7867a218838c8e432bcba002dbb98ea8c73df013f5a905e28f89daaf3226d913
+object_properties_with_domain_and_range: 113
+output_file_hashes:
+  alignments.ttl: c0b441803e3f3c31621cefd99c2aa2483100298e18ba31863ddfffa3c82d1a28
+  auto_alignment_ledger.json: 401c8e3644fbe956601709c13a0fec48fcf9f560f0d41d1e95cdcb7b12dcaae6
+  auto_alignment_ledger.md: 92a6d6dd5653124eec9eef865d430e30b2c880b73f698e9c405856b1341f3410
+  coastal_remote_sensing.ttl: f169c02b8a5f8953b01d879eb03b6ccbf348721e90c8451c7ce5a35a78198357
+  coastal_sds.owl: 37369c71a083a70d30872d73c4107c3c7c983088df1e9aa08160ae67a2307da6
+  coastal_sds.ttl: fa9bc7a24a0ab28d668defad2569cda7bc7e73aa420e62f46e772a132d71a5bf
+  lexicon.ttl: 9bcd0e0134c8b87665bd5ee23dd346c6b2dfbc0ad404bfbf6f2b583410f66826
+profile_path: profiles/sweet_mls_aio_sds_auto.yaml
+profile_sha256: c78389cc09d03ed57988f22f9c37f54c953cbac3b6a9c5ffa1d0c46e90732039
+project_name: sweet-mls-aio-coastal-sds
+reasoner_consistent: true
+total_classes: 736
+total_datatype_properties: 11
+total_object_properties: 113
+total_triples: 6686
+version: 2.2.0
+vertical_ontology_name: coastal_sds

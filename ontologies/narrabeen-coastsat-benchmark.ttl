@@ -1,0 +1,494 @@
+# Case-Study ABox (narrabeen-coastsat-benchmark v2.2.0)
+
+@prefix abox_ont: <https://ontoupagus.example.org/ontologies/abox/> .
+@prefix aio: <https://w3id.org/aio/> .
+@prefix bridge: <https://ontoupagus.example.org/ontologies/coastal-sds/bridge#> .
+@prefix coastal_ont: <https://ontoupagus.example.org/ontologies/coastal-sds/> .
+@prefix coastal_sds: <https://ontoupagus.example.org/ontologies/coastal-sds#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix mls: <http://www.w3.org/ns/mls#> .
+@prefix narrabeen: <https://ontoupagus.example.org/ontologies/abox/narrabeen#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix realmLandCoastal: <http://sweetontology.net/realmLandCoastal/> .
+@prefix relaMath: <http://sweetontology.net/relaMath/> .
+@prefix relaProv: <http://sweetontology.net/relaProvenance/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix sweet_prop: <http://sweetontology.net/prop/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+dcterms:source a owl:AnnotationProperty .
+
+skos:definition a owl:AnnotationProperty .
+
+skos:prefLabel a owl:AnnotationProperty .
+
+prov:value a owl:AnnotationProperty .
+
+narrabeen:narrabeen_landsat5_tm_platform a owl:NamedIndividual,
+        coastal_sds:EarthObservationSatellite ;
+    rdfs:label "Landsat 5 (TM) Earth Observation Satellite over Narrabeen"@en ;
+    dcterms:source "vos-2019[7980:8279]"@en ;
+    skos:definition "USGS Landsat 5 Thematic Mapper optical Earth observation satellite providing 30 m TOA reflectance imagery (1984-2013) accessed via CoastSat."@en ;
+    skos:prefLabel "Landsat 5 (TM) Earth Observation Satellite over Narrabeen"@en ;
+    prov:value """The Coastsat toolkit provides an interface to the GEE API to enable
+easy access to all the TOA (Top-of-Atmosphere) reflectance images from
+the Landsat 5 (TM), Landsat 7 (EMTþ) and Landsat 8 (OLI) Tier 1 collections as well as Sentinel-2 (MSI) Level-1C products, which also
+represent TOA reflectance."""@en ;
+    bridge:groundsInRealm narrabeen:narrabeen_collaroy_beach .
+
+narrabeen:narrabeen_landsat7_etm_platform a owl:NamedIndividual,
+        coastal_sds:EarthObservationSatellite ;
+    rdfs:label "Landsat 7 (ETM+) Earth Observation Satellite over Narrabeen"@en ;
+    dcterms:source "vos-2019[7980:8279]"@en ;
+    skos:definition "USGS Landsat 7 Enhanced Thematic Mapper Plus optical Earth observation satellite providing 30 m multispectral and 15 m panchromatic TOA imagery accessed via CoastSat."@en ;
+    skos:prefLabel "Landsat 7 (ETM+) Earth Observation Satellite over Narrabeen"@en ;
+    prov:value """The Coastsat toolkit provides an interface to the GEE API to enable
+easy access to all the TOA (Top-of-Atmosphere) reflectance images from
+the Landsat 5 (TM), Landsat 7 (EMTþ) and Landsat 8 (OLI) Tier 1 collections as well as Sentinel-2 (MSI) Level-1C products, which also
+represent TOA reflectance."""@en ;
+    bridge:groundsInRealm narrabeen:narrabeen_collaroy_beach .
+
+narrabeen:narrabeen_landsat8_oli_platform a owl:NamedIndividual,
+        coastal_sds:EarthObservationSatellite ;
+    rdfs:label "Landsat 8 (OLI) Earth Observation Satellite over Narrabeen"@en ;
+    dcterms:source "vos-2019[7980:8279]"@en ;
+    skos:definition "USGS Landsat 8 Operational Land Imager optical Earth observation satellite providing 30 m multispectral and 15 m panchromatic TOA imagery accessed via CoastSat."@en ;
+    skos:prefLabel "Landsat 8 (OLI) Earth Observation Satellite over Narrabeen"@en ;
+    prov:value """The Coastsat toolkit provides an interface to the GEE API to enable
+easy access to all the TOA (Top-of-Atmosphere) reflectance images from
+the Landsat 5 (TM), Landsat 7 (EMTþ) and Landsat 8 (OLI) Tier 1 collections as well as Sentinel-2 (MSI) Level-1C products, which also
+represent TOA reflectance."""@en ;
+    bridge:groundsInRealm narrabeen:narrabeen_collaroy_beach .
+
+narrabeen:narrabeen_sentinel2_msi_platform a owl:NamedIndividual,
+        coastal_sds:Sentinel2Satellite ;
+    rdfs:label "Sentinel-2 (MSI) Earth Observation Satellite over Narrabeen"@en ;
+    dcterms:source "vos-2019[17264:17390]"@en ;
+    skos:definition "Copernicus Sentinel-2 MultiSpectral Instrument optical satellite platform observing the Narrabeen-Collaroy region of interest."@en ;
+    skos:prefLabel "Sentinel-2 (MSI) Earth Observation Satellite over Narrabeen"@en ;
+    prov:value "Fig. 2. a) Example region of interest within RGB image located at Narrabeen-Collaroy in southeast Australia, Sentinel-2 (MSI)."@en ;
+    bridge:groundsInRealm narrabeen:narrabeen_collaroy_beach .
+
+abox_ont:narrabeen-coastsat a owl:Ontology ;
+    owl:imports coastal_ont:merged ;
+    owl:versionInfo "2.2.0"@en ;
+    skos:definition "Quote-grounded case-study ABox graph for narrabeen-coastsat-benchmark."@en .
+
+narrabeen:coastsat_alongshore_averaging_25m_param a owl:NamedIndividual,
+        mls:HyperParameter ;
+    rdfs:label "CoastSat Transect Intersection Alongshore Averaging Window (25 m)"@en ;
+    dcterms:source "vos-2019[19280:19614]"@en ;
+    skos:definition "Default 25 m alongshore averaging radius around each shore-normal transect used to minimise wave runup (swash) effects during transect intersection."@en ;
+    skos:prefLabel "CoastSat Transect Intersection Alongshore Averaging Window (25 m)"@en ;
+    mls:hasValue 2.5e+01 ;
+    prov:value """To minimise the effect of localised water levels due to wave runup on the
+beach face (i.e., swash), the intersection between the instantaneous
+shoreline and the shore-normal transects is calculated as the alongshore
+average of the shoreline points located within 25 m (default value which
+can be modified by the user) of the transect."""@en ;
+    coastal_sds:hasParameterValue 2.5e+01 ;
+    bridge:usesProcess narrabeen:narrabeen_transect_intersection_step .
+
+narrabeen:coastsat_cloud_cover_threshold_param a owl:NamedIndividual,
+        mls:HyperParameter ;
+    rdfs:label "CoastSat ROI Cloud-Cover Percentage Threshold Parameter"@en ;
+    dcterms:source "vos-2019[9974:10498]"@en ;
+    skos:definition "User-defined maximum ROI cloud-cover percentage threshold parameter used during CoastSat QA-band cloud masking."@en ;
+    skos:prefLabel "CoastSat ROI Cloud-Cover Percentage Threshold Parameter"@en ;
+    prov:value """Prior to extracting the shoreline, the TOA images are pre-processed
+as follows:
+Cloud masking: each image is supplemented by a Quality Assessment band, pre-computed by the data provider (USGS for Landsat or ESA
+for Sentinel-2), which contains a per-pixel cloud mask. With this information, the percentage of cloud cover is calculated based on the number
+of cloudy pixels inside the region of interest and a user-defined cloud
+cover threshold is used to discard all the images that exceed a certain
+percentage of cloud cover."""@en ;
+    bridge:usesProcess narrabeen:narrabeen_cloud_masking_step .
+
+narrabeen:coastsat_landsat_downsampling_15m_param a owl:NamedIndividual,
+        mls:HyperParameter ;
+    rdfs:label "CoastSat Landsat Pansharpened Spatial Resolution Parameter (15 m)"@en ;
+    dcterms:source "vos-2019[10499:11022]"@en ;
+    skos:definition "Target 15 m spatial resolution parameter achieved when pansharpening and down-sampling 30 m Landsat bands in CoastSat preprocessing."@en ;
+    skos:prefLabel "CoastSat Landsat Pansharpened Spatial Resolution Parameter (15 m)"@en ;
+    mls:hasValue 1.5e+01 ;
+    prov:value """Panchromatic image sharpening and down-sampling: in this
+next pre-processing step the spatial resolution of the satellite image is
+enhanced to achieve an optimal shoreline detection. For Landsat 7
+(ETMþ) and Landsat 8 (OLI) images, the higher resolution panchromatic
+band (see Table 1) is used to increase the resolution of the bands, whose
+portion of the electromagnetic spectrum is covered by the panchromatic
+band, from 30 to 15 m by applying a data fusion method based on
+principal component analysis (Tu et al., 2001)."""@en ;
+    coastal_sds:hasParameterValue 1.5e+01 ;
+    bridge:usesProcess narrabeen:narrabeen_pansharpening_downsampling_step .
+
+narrabeen:narrabeen_beach_face_slope a owl:NamedIndividual,
+        coastal_sds:BeachFaceSlope ;
+    rdfs:label "Narrabeen Characteristic Beach-Face Slope (0.1)"@en ;
+    dcterms:source "vos-2019[21519:21628]"@en ;
+    skos:definition "Characteristic intertidal cross-shore beach-face slope of 0.1 at Narrabeen-Collaroy used for tidal translation."@en ;
+    skos:prefLabel "Narrabeen Characteristic Beach-Face Slope (0.1)"@en ;
+    mls:hasValue 1e-01 ;
+    prov:value """The tidal regime is microtidal (mean spring tide
+range 1.3 m) and the characteristic beach face slope is 0.1."""@en ;
+    bridge:groundsInRealm narrabeen:narrabeen_collaroy_beach .
+
+narrabeen:narrabeen_extracted_shorelines_untyped a owl:NamedIndividual ;
+    rdfs:label "Narrabeen 502 Extracted 2D Shoreline Contours (1987-2018)"@en ;
+    dcterms:source "vos-2019[21629:21862]"@en ;
+    skos:definition "Set of 502 extracted 2D satellite-derived shoreline contours asserted without an explicit domain class to verify OWL 2 DL realization."@en ;
+    skos:prefLabel "Narrabeen 502 Extracted 2D Shoreline Contours (1987-2018)"@en ;
+    prov:value """All suitable and publicly available satellite images covering
+Narrabeen-Collaroy were retrieved and processed using CoastSat as
+described in Section 2. A total of 502 satellite-derived shorelines were
+extracted between 1987 and 2018."""@en ;
+    prov:wasGeneratedBy narrabeen:coastsat_narrabeen_extraction_run .
+
+narrabeen:narrabeen_pf1_validation_step a owl:NamedIndividual,
+        coastal_sds:TimeSeriesValidation ;
+    rdfs:label "Narrabeen PF1 In-Situ Beach Survey Time-Series Validation (Fitted Normal Error Distribution)"@en ;
+    dcterms:source "vos-2019[32768:33000]"@en ;
+    relaProv:wasTriggeredBy narrabeen:narrabeen_tidal_correction_step ;
+    skos:definition "Validation of the tidally-corrected CoastSat PF1 shoreline time series against monthly Narrabeen in-situ beach profile surveys, exhibiting a fitted normal horizontal error distribution."@en ;
+    skos:prefLabel "Narrabeen PF1 In-Situ Beach Survey Time-Series Validation (Fitted Normal Error Distribution)"@en ;
+    prov:value "Fig. 4. a) Tidally-corrected time-series of shoreline position extracted by CoastSat along transect PF1 at Narrabeen-Collaroy, Australia. b) Histogram of the horizontal errors, the dashed line indicates a fitted normal distribution."@en .
+
+narrabeen:narrabeen_r2_0_8 a sweet_prop:Measure,
+        owl:NamedIndividual ;
+    rdfs:label "Narrabeen PF1 Coefficient of Determination (R2 = 0.8)"@en ;
+    dcterms:source "vos-2019[22372:22588]"@en ;
+    skos:definition "Coefficient of determination of 0.8 between CoastSat satellite-derived shorelines and Narrabeen PF1 in-situ observations."@en ;
+    skos:prefLabel "Narrabeen PF1 Coefficient of Determination (R2 = 0.8)"@en ;
+    mls:hasValue 8e-01 ;
+    prov:value """The satellite-derived shorelines match very well with the in-situ
+observations, with a coefficient of determination of 0.8, a RMSE of
+7.2 m, a slight seaward bias of 1.4 m and 90% of the errors falling within
+11.2 m."""@en ;
+    coastal_sds:hasMetricValue 8e-01 ;
+    bridge:groundsInRealm narrabeen:narrabeen_physical_shoreline .
+
+narrabeen:narrabeen_wave_runup_swash a owl:NamedIndividual,
+        coastal_sds:WaveRunup ;
+    rdfs:label "Narrabeen Beach-Face Wave Runup (Swash) Water-Level Fluctuation"@en ;
+    dcterms:source "vos-2019[19280:19614]"@en ;
+    skos:definition "Localised instantaneous water-level fluctuation due to wave runup (swash) on the Narrabeen beach face mitigated via 25 m alongshore averaging during transect intersection."@en ;
+    skos:prefLabel "Narrabeen Beach-Face Wave Runup (Swash) Water-Level Fluctuation"@en ;
+    prov:value """To minimise the effect of localised water levels due to wave runup on the
+beach face (i.e., swash), the intersection between the instantaneous
+shoreline and the shore-normal transects is calculated as the alongshore
+average of the shoreline points located within 25 m (default value which
+can be modified by the user) of the transect."""@en ;
+    bridge:groundsInRealm narrabeen:narrabeen_collaroy_beach .
+
+narrabeen:coastsat_mlp_pixel_classifier a owl:NamedIndividual,
+        coastal_sds:MultilayerPerceptron ;
+    rdfs:label "CoastSat Scikit-Learn Multilayer Perceptron Classifier"@en ;
+    dcterms:source "vos-2019[13115:13401]"@en ;
+    skos:definition "Supervised Multilayer Perceptron neural network classifying pixels into sand, water, white-water, and other land features."@en ;
+    skos:prefLabel "CoastSat Scikit-Learn Multilayer Perceptron Classifier"@en ;
+    prov:value """Image classification
+A Neural Network classifier (Civco, 1993), referred to as Multilayer
+Perceptron in scikit-learn, is used to label each pixel of the image with
+one of four classes: 'sand', 'water', 'white-water', 'other land features'
+(e.g., vegetation, buildings, rocky headlands)."""@en .
+
+narrabeen:coastsat_narrabeen_extraction_run a owl:NamedIndividual,
+        coastal_sds:ShorelineDetection ;
+    rdfs:label "Narrabeen-Collaroy Multi-Decadal CoastSat Shoreline Extraction Run (1987-2018)"@en ;
+    dcterms:source "vos-2019[21629:21862]"@en ;
+    relaProv:wasTriggeredBy narrabeen:narrabeen_pansharpening_downsampling_step ;
+    skos:definition "Execution of the CoastSat shoreline detection workflow extracting 502 satellite-derived shorelines at Narrabeen-Collaroy between 1987 and 2018."@en ;
+    skos:prefLabel "Narrabeen-Collaroy Multi-Decadal CoastSat Shoreline Extraction Run (1987-2018)"@en ;
+    mls:hasOutput narrabeen:narrabeen_sds_timeseries ;
+    prov:value """All suitable and publicly available satellite images covering
+Narrabeen-Collaroy were retrieved and processed using CoastSat as
+described in Section 2. A total of 502 satellite-derived shorelines were
+extracted between 1987 and 2018."""@en ;
+    bridge:evaluatedBy narrabeen:narrabeen_rmse_7_2m ;
+    bridge:groundsInRealm narrabeen:narrabeen_collaroy_beach,
+        narrabeen:narrabeen_physical_shoreline ;
+    bridge:producesOutput narrabeen:narrabeen_extracted_shorelines_untyped ;
+    bridge:usesAlgorithm narrabeen:coastsat_mlp_pixel_classifier,
+        narrabeen:marching_squares_subpixel_spec,
+        narrabeen:otsu_mndwi_thresholding_spec ;
+    bridge:usesExperiment narrabeen:narrabeen_pf1_validation_step ;
+    bridge:usesImplementation narrabeen:coastsat_toolkit_v1 ;
+    bridge:usesInput narrabeen:narrabeen_landsat_sentinel2_stack .
+
+narrabeen:coastsat_pca_pansharpening_spec a owl:NamedIndividual,
+        aio:PrincipalComponentAnalysis ;
+    rdfs:label "CoastSat Principal Component Analysis Pansharpening Method"@en ;
+    dcterms:source "vos-2019[10499:11022]"@en ;
+    skos:definition "Principal Component Analysis data-fusion method used in CoastSat preprocessing to sharpen 30 m Landsat 7/8 bands to 15 m using the panchromatic band."@en ;
+    skos:prefLabel "CoastSat Principal Component Analysis Pansharpening Method"@en ;
+    prov:value """Panchromatic image sharpening and down-sampling: in this
+next pre-processing step the spatial resolution of the satellite image is
+enhanced to achieve an optimal shoreline detection. For Landsat 7
+(ETMþ) and Landsat 8 (OLI) images, the higher resolution panchromatic
+band (see Table 1) is used to increase the resolution of the bands, whose
+portion of the electromagnetic spectrum is covered by the panchromatic
+band, from 30 to 15 m by applying a data fusion method based on
+principal component analysis (Tu et al., 2001)."""@en ;
+    bridge:specifiesInput narrabeen:narrabeen_landsat_sentinel2_stack .
+
+narrabeen:marching_squares_subpixel_spec a owl:NamedIndividual,
+        coastal_sds:MarchingSquaresAlgorithm ;
+    rdfs:label "CoastSat Marching Squares Sub-Pixel Contouring Algorithm"@en ;
+    dcterms:source "vos-2019[18320:18528]"@en ;
+    skos:definition "Marching Squares sub-pixel iso-valued contour extraction algorithm tracing the MNDWI sand/water threshold."@en ;
+    skos:prefLabel "CoastSat Marching Squares Sub-Pixel Contouring Algorithm"@en ;
+    prov:value """by applying the Marching Squares algorithm (Cipolletti et al., 2012;
+Lorensen and Cline, 1987). This iso-valued contour represents the
+shoreline (Fig. 2d, 2e and 2f) and matches with the sand/water
+interface."""@en ;
+    bridge:specifiesInput narrabeen:narrabeen_mndwi_raster ;
+    bridge:specifiesOutput narrabeen:narrabeen_sds_timeseries .
+
+narrabeen:narrabeen_90pct_error_11_2m a sweet_prop:Error,
+        owl:NamedIndividual ;
+    rdfs:label "Narrabeen PF1 90th-Percentile Horizontal Error Bound (11.2 m, Normal Distribution)"@en ;
+    dcterms:source "vos-2019[22372:22588]"@en ;
+    relaMath:hasError 11.2 ;
+    skos:definition "90th-percentile horizontal error bound of 11.2 m for the Narrabeen PF1 satellite-derived shorelines under a fitted normal error distribution."@en ;
+    skos:prefLabel "Narrabeen PF1 90th-Percentile Horizontal Error Bound (11.2 m, Normal Distribution)"@en ;
+    mls:hasValue 1.12e+01 ;
+    prov:value """The satellite-derived shorelines match very well with the in-situ
+observations, with a coefficient of determination of 0.8, a RMSE of
+7.2 m, a slight seaward bias of 1.4 m and 90% of the errors falling within
+11.2 m."""@en ;
+    coastal_sds:hasUnitSymbol "m"^^xsd:string ;
+    bridge:groundsInRealm narrabeen:narrabeen_physical_shoreline .
+
+narrabeen:narrabeen_cloud_masking_step a owl:NamedIndividual,
+        coastal_sds:CloudMasking ;
+    rdfs:label "Narrabeen QA-Band Cloud Masking Step"@en ;
+    dcterms:source "vos-2019[9974:10498]"@en ;
+    skos:definition "CoastSat preprocessing step computing per-pixel QA-band cloud cover percentage within the Narrabeen ROI and discarding scenes above the cloud-cover threshold."@en ;
+    skos:prefLabel "Narrabeen QA-Band Cloud Masking Step"@en ;
+    prov:value """Prior to extracting the shoreline, the TOA images are pre-processed
+as follows:
+Cloud masking: each image is supplemented by a Quality Assessment band, pre-computed by the data provider (USGS for Landsat or ESA
+for Sentinel-2), which contains a per-pixel cloud mask. With this information, the percentage of cloud cover is calculated based on the number
+of cloudy pixels inside the region of interest and a user-defined cloud
+cover threshold is used to discard all the images that exceed a certain
+percentage of cloud cover."""@en ;
+    bridge:usesInput narrabeen:narrabeen_landsat_sentinel2_stack .
+
+narrabeen:narrabeen_mndwi_raster a owl:NamedIndividual,
+        coastal_sds:ModifiedNormalizedDifferenceWaterIndex ;
+    rdfs:label "Narrabeen MNDWI Spectral Water Index Raster"@en ;
+    dcterms:source "vos-2019[14721:14973]"@en ;
+    skos:definition "Modified Normalized Difference Water Index raster computed for sub-pixel sand-water boundary segmentation."@en ;
+    skos:prefLabel "Narrabeen MNDWI Spectral Water Index Raster"@en ;
+    prov:value """Sub-pixel resolution border segmentation
+In this second step of shoreline detection, the boundary between
+sand and water is extracted using the Modified Normalized Difference
+Water Index (MNDWI) applied to each of the classified images (Section
+2.3.1)."""@en .
+
+narrabeen:narrabeen_pansharpening_downsampling_step a owl:NamedIndividual,
+        aio:Preprocessing ;
+    rdfs:label "Narrabeen Panchromatic Image Sharpening & Bilinear Down-Sampling Step (30 m to 15 m)"@en ;
+    dcterms:source "vos-2019[10499:11022]"@en ;
+    relaProv:wasTriggeredBy narrabeen:narrabeen_cloud_masking_step ;
+    skos:definition "CoastSat spatial-resolution enhancement preprocessing step applying PCA pansharpening and bilinear down-sampling (30 m to 15 m for Landsat; 20 m to 10 m SWIR1 for Sentinel-2)."@en ;
+    skos:prefLabel "Narrabeen Panchromatic Image Sharpening & Bilinear Down-Sampling Step (30 m to 15 m)"@en ;
+    prov:value """Panchromatic image sharpening and down-sampling: in this
+next pre-processing step the spatial resolution of the satellite image is
+enhanced to achieve an optimal shoreline detection. For Landsat 7
+(ETMþ) and Landsat 8 (OLI) images, the higher resolution panchromatic
+band (see Table 1) is used to increase the resolution of the bands, whose
+portion of the electromagnetic spectrum is covered by the panchromatic
+band, from 30 to 15 m by applying a data fusion method based on
+principal component analysis (Tu et al., 2001)."""@en ;
+    bridge:groundsInRealm narrabeen:narrabeen_collaroy_beach ;
+    bridge:usesAlgorithm narrabeen:coastsat_pca_pansharpening_spec ;
+    bridge:usesImplementation narrabeen:coastsat_toolkit_v1 ;
+    bridge:usesInput narrabeen:narrabeen_landsat_sentinel2_stack .
+
+narrabeen:narrabeen_seaward_bias_1_4m a sweet_prop:Error,
+        owl:NamedIndividual ;
+    rdfs:label "Narrabeen PF1 Tidally-Corrected Seaward Bias (1.4 m)"@en ;
+    dcterms:source "vos-2019[22372:22588]"@en ;
+    relaMath:hasError 1.4 ;
+    skos:definition "Residual seaward horizontal mean bias of 1.4 m on the tidally-corrected Narrabeen PF1 shoreline time series (reduced from 7.2 m prior to tidal correction)."@en ;
+    skos:prefLabel "Narrabeen PF1 Tidally-Corrected Seaward Bias (1.4 m)"@en ;
+    mls:hasValue 1.4e+00 ;
+    prov:value """The satellite-derived shorelines match very well with the in-situ
+observations, with a coefficient of determination of 0.8, a RMSE of
+7.2 m, a slight seaward bias of 1.4 m and 90% of the errors falling within
+11.2 m."""@en ;
+    coastal_sds:hasUnitSymbol "m"^^xsd:string ;
+    bridge:groundsInRealm narrabeen:narrabeen_physical_shoreline .
+
+narrabeen:narrabeen_tidal_aliasing_bias a owl:NamedIndividual,
+        coastal_sds:TidalAliasing ;
+    rdfs:label "Narrabeen Sun-Synchronous Tidal Aliasing Mean Error (7.2 m Uncorrected)"@en ;
+    dcterms:source "vos-2019[26610:26954]"@en ;
+    relaMath:hasError 7.2 ;
+    skos:definition "Tidal aliasing bias of 7.2 m mean error observed in the non-tidally corrected shoreline time series along PF1 due to sun-synchronous satellite sampling of tidal cycles."@en ;
+    skos:prefLabel "Narrabeen Sun-Synchronous Tidal Aliasing Mean Error (7.2 m Uncorrected)"@en ;
+    mls:hasValue 7.2e+00 ;
+    prov:value """Thus, the time-series of shoreline
+change along shore-normal transects extracted with CoastSat may
+contain a tidal bias that the user should be aware of. For instance, the
+non-tidally corrected time-series along PF1 at Narrabeen result in a
+7.2 m mean error, compared to a 1.4 m mean error for the
+tidally-corrected time-series shown in Fig. 4."""@en ;
+    coastal_sds:hasUnitSymbol "m"^^xsd:string ;
+    bridge:groundsInRealm narrabeen:narrabeen_collaroy_beach .
+
+narrabeen:narrabeen_tidal_correction_step a owl:NamedIndividual,
+        coastal_sds:TidalCorrection ;
+    rdfs:label "Narrabeen Tidal Elevation Translation to MHWS (zref = 0.7 m AHD)"@en ;
+    dcterms:source "vos-2019[22036:22223]"@en ;
+    relaProv:wasTriggeredBy narrabeen:narrabeen_transect_intersection_step ;
+    skos:definition "Post-processing tidal correction translating cross-shore shoreline positions to 0.7 m Australian Height Datum using the 0.1 beach-face slope."@en ;
+    skos:prefLabel "Narrabeen Tidal Elevation Translation to MHWS (zref = 0.7 m AHD)"@en ;
+    prov:value """Post-processing of the shoreline data was undertaken to translate all
+data to zref ¼ 0.7 m relative to the Australian Height Datum (corresponding to Mean High Water Springs at Narrabeen)."""@en ;
+    bridge:groundsInRealm narrabeen:narrabeen_collaroy_beach ;
+    bridge:hasParameter narrabeen:narrabeen_beach_face_slope ;
+    bridge:hasSpatialContext narrabeen:narrabeen_pf1_transect .
+
+narrabeen:narrabeen_uncorrected_waterlines a owl:NamedIndividual,
+        coastal_sds:SatelliteDerivedWaterline ;
+    rdfs:label "Narrabeen PF1 Non-Tidally Corrected Instantaneous Waterline Time-Series"@en ;
+    dcterms:source "vos-2019[26610:26954]"@en ;
+    skos:definition "Non-tidally corrected cross-shore instantaneous waterline positions along PF1 exhibiting a 7.2 m mean tidal-aliasing error prior to tidal elevation translation."@en ;
+    skos:prefLabel "Narrabeen PF1 Non-Tidally Corrected Instantaneous Waterline Time-Series"@en ;
+    prov:value """Thus, the time-series of shoreline
+change along shore-normal transects extracted with CoastSat may
+contain a tidal bias that the user should be aware of. For instance, the
+non-tidally corrected time-series along PF1 at Narrabeen result in a
+7.2 m mean error, compared to a 1.4 m mean error for the
+tidally-corrected time-series shown in Fig. 4."""@en ;
+    prov:wasGeneratedBy narrabeen:narrabeen_transect_intersection_step ;
+    coastal_sds:impactedBy narrabeen:narrabeen_tidal_aliasing_bias ;
+    bridge:hasUncertaintySource narrabeen:narrabeen_tidal_aliasing_bias ;
+    bridge:locatedInRealm narrabeen:narrabeen_collaroy_beach ;
+    bridge:observesPhenomena narrabeen:narrabeen_wave_runup_swash .
+
+narrabeen:otsu_mndwi_thresholding_spec a owl:NamedIndividual,
+        coastal_sds:OtsuThresholdingAlgorithm ;
+    rdfs:label "CoastSat Otsu MNDWI Thresholding Algorithm"@en ;
+    dcterms:source "vos-2019[16208:16512]"@en ;
+    skos:definition "Otsu inter-class variance maximization algorithm computing the sand/water MNDWI threshold while excluding white-water and land pixels."@en ;
+    skos:prefLabel "CoastSat Otsu MNDWI Thresholding Algorithm"@en ;
+    prov:value """Accordingly, the 'sand'/'water' threshold is computed applying Otsu's
+thresholding algorithm (Otsu, 1979) to find the MNDWI value that
+maximises inter-class variance between the 'sand' and 'water' distributions, excluding upfront the pixels belonging to the 'white-water' and
+'other land features' class."""@en ;
+    bridge:specifiesInput narrabeen:narrabeen_mndwi_raster .
+
+narrabeen:coastsat_toolkit_v1 a owl:NamedIndividual,
+        coastal_sds:CoastsatPythonToolkit ;
+    rdfs:label "CoastSat Open-Source Python Toolkit"@en ;
+    dcterms:source "vos-2019[907:1069]"@en ;
+    skos:definition "Google Earth Engine-enabled Python software toolkit for satellite-derived shoreline extraction."@en ;
+    skos:prefLabel "CoastSat Open-Source Python Toolkit"@en ;
+    mls:hasHyperParameter narrabeen:coastsat_alongshore_averaging_25m_param,
+        narrabeen:coastsat_cloud_cover_threshold_param,
+        narrabeen:coastsat_landsat_downsampling_15m_param ;
+    prov:value """The toolkit exploits the capabilities of Google Earth Engine to efficiently retrieve Landsat and Sentinel-2
+images cropped to any user-defined region of interest."""@en ;
+    bridge:specifiesInput narrabeen:narrabeen_landsat_sentinel2_stack ;
+    bridge:specifiesOutput narrabeen:narrabeen_sds_timeseries ;
+    bridge:usesAlgorithm narrabeen:coastsat_mlp_pixel_classifier,
+        narrabeen:coastsat_pca_pansharpening_spec,
+        narrabeen:marching_squares_subpixel_spec,
+        narrabeen:otsu_mndwi_thresholding_spec .
+
+narrabeen:narrabeen_pf1_transect a owl:NamedIndividual,
+        coastal_sds:ShoreNormalTransect ;
+    rdfs:label "Narrabeen Profile 1 (PF1) Shore-Normal Survey Transect"@en ;
+    dcterms:source "vos-2019[21078:21227]"@en ;
+    skos:definition "Shore-normal cross-shore survey transect PF1 toward the northern end of the Narrabeen-Collaroy embayment."@en ;
+    skos:prefLabel "Narrabeen Profile 1 (PF1) Shore-Normal Survey Transect"@en ;
+    prov:value """survey transect located toward the north end of
+the Narrabeen-Collaroy embayment in southeast Australia and labelled
+as 'Profile 1' (PF1) in Fig. 2a."""@en ;
+    bridge:groundsInRealm narrabeen:narrabeen_collaroy_beach .
+
+narrabeen:narrabeen_rmse_7_2m a owl:NamedIndividual,
+        coastal_sds:RootMeanSquareError ;
+    rdfs:label "Narrabeen PF1 Cross-Shore RMSE (7.2 m)"@en ;
+    dcterms:source "vos-2019[22372:22588]"@en ;
+    relaMath:hasError 7.2 ;
+    skos:definition "Root mean square error of 7.2 m achieved against multi-decadal Narrabeen PF1 in-situ beach survey observations (with fitted normal horizontal error distribution)."@en ;
+    skos:prefLabel "Narrabeen PF1 Cross-Shore RMSE (7.2 m)"@en ;
+    mls:hasValue 7.2e+00 ;
+    prov:value """The satellite-derived shorelines match very well with the in-situ
+observations, with a coefficient of determination of 0.8, a RMSE of
+7.2 m, a slight seaward bias of 1.4 m and 90% of the errors falling within
+11.2 m."""@en ;
+    coastal_sds:hasUncertaintyValue 7.2e+00 ;
+    coastal_sds:hasUnitSymbol "m"^^xsd:string ;
+    bridge:groundsInRealm narrabeen:narrabeen_physical_shoreline .
+
+narrabeen:narrabeen_sds_timeseries a owl:NamedIndividual,
+        coastal_sds:ShorelineOutputArtifact ;
+    rdfs:label "Narrabeen PF1 Cross-Shore Shoreline Position Time-Series"@en ;
+    dcterms:source "vos-2019[21863:22035]"@en ;
+    skos:definition "Tidally-corrected satellite-derived cross-shore shoreline position time series along PF1 at Narrabeen-Collaroy with fitted normal horizontal error distribution."@en ;
+    skos:prefLabel "Narrabeen PF1 Cross-Shore Shoreline Position Time-Series"@en ;
+    prov:value """A time-series of shoreline cross-shore
+position was obtained by computing the intersection between the
+extracted shorelines and the shore-normal transect PF1 (see Fig. 2d)."""@en ;
+    prov:wasGeneratedBy narrabeen:narrabeen_tidal_correction_step ;
+    coastal_sds:translatedFrom narrabeen:narrabeen_uncorrected_waterlines ;
+    bridge:evaluatedBy narrabeen:narrabeen_90pct_error_11_2m,
+        narrabeen:narrabeen_r2_0_8,
+        narrabeen:narrabeen_rmse_7_2m,
+        narrabeen:narrabeen_seaward_bias_1_4m ;
+    bridge:hasUncertaintySource narrabeen:narrabeen_90pct_error_11_2m,
+        narrabeen:narrabeen_rmse_7_2m,
+        narrabeen:narrabeen_seaward_bias_1_4m ;
+    bridge:locatedInRealm narrabeen:narrabeen_collaroy_beach .
+
+narrabeen:narrabeen_transect_intersection_step a owl:NamedIndividual,
+        coastal_sds:TransectIntersection ;
+    rdfs:label "Narrabeen PF1 Shore-Normal Transect Intersection Step (25 m Alongshore Averaging)"@en ;
+    dcterms:source "vos-2019[21863:22035]"@en ;
+    relaProv:wasTriggeredBy narrabeen:coastsat_narrabeen_extraction_run ;
+    skos:definition "Post-processing step intersecting the 502 extracted 2D shoreline contours with shore-normal transect PF1 using a 25 m alongshore averaging window."@en ;
+    skos:prefLabel "Narrabeen PF1 Shore-Normal Transect Intersection Step (25 m Alongshore Averaging)"@en ;
+    prov:value """A time-series of shoreline cross-shore
+position was obtained by computing the intersection between the
+extracted shorelines and the shore-normal transect PF1 (see Fig. 2d)."""@en ;
+    coastal_sds:alongTransect narrabeen:narrabeen_pf1_transect ;
+    bridge:groundsInRealm narrabeen:narrabeen_collaroy_beach ;
+    bridge:hasSpatialContext narrabeen:narrabeen_pf1_transect ;
+    bridge:producesOutput narrabeen:narrabeen_uncorrected_waterlines ;
+    bridge:usesImplementation narrabeen:coastsat_toolkit_v1 .
+
+narrabeen:narrabeen_landsat_sentinel2_stack a owl:NamedIndividual,
+        coastal_sds:OpticalSatelliteImage ;
+    rdfs:label "Narrabeen Landsat & Sentinel-2 Optical Image Stack"@en ;
+    dcterms:source "vos-2019[907:1069]"@en ;
+    skos:definition "Cropped multispectral Landsat and Sentinel-2 optical satellite imagery covering Narrabeen-Collaroy."@en ;
+    skos:prefLabel "Narrabeen Landsat & Sentinel-2 Optical Image Stack"@en ;
+    prov:value """The toolkit exploits the capabilities of Google Earth Engine to efficiently retrieve Landsat and Sentinel-2
+images cropped to any user-defined region of interest."""@en ;
+    bridge:locatedInRealm narrabeen:narrabeen_collaroy_beach .
+
+narrabeen:narrabeen_physical_shoreline a realmLandCoastal:Shoreline,
+        owl:NamedIndividual ;
+    rdfs:label "Narrabeen-Collaroy Physical Sand-Water Shoreline"@en ;
+    dcterms:source "vos-2019[18416:18528]"@en ;
+    skos:definition "The physical coastal geomorphic boundary at the instantaneous sand-water interface along Narrabeen-Collaroy."@en ;
+    skos:prefLabel "Narrabeen-Collaroy Physical Sand-Water Shoreline"@en ;
+    prov:value """This iso-valued contour represents the
+shoreline (Fig. 2d, 2e and 2f) and matches with the sand/water
+interface."""@en .
+
+narrabeen:narrabeen_collaroy_beach a realmLandCoastal:Shore,
+        owl:NamedIndividual ;
+    rdfs:label "Narrabeen-Collaroy Embayment & Sandy Shore"@en ;
+    dcterms:source "vos-2019[21228:21427]"@en ;
+    skos:definition "The 3.6 km microtidal sandy coastal shore and embayment on the Northern Beaches of Sydney, southeast Australia."@en ;
+    skos:prefLabel "Narrabeen-Collaroy Embayment & Sandy Shore"@en ;
+    prov:value """Narrabeen-Collaroy is a world-renowned coastal monitoring site
+situated on the Northern Beaches of Sydney. The 3.6 km long embayment has been surveyed monthly since 1976 at five cross-shore transects"""@en .

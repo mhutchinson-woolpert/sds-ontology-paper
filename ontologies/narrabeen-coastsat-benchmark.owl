@@ -1,0 +1,516 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about="http://purl.org/dc/terms/source">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"></rdf:type>
+  </rdf:Description>
+<rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#definition">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"></rdf:type>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#prefLabel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"></rdf:type>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/ns/prov#value">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"></rdf:type>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#coastsat_alongshore_averaging_25m_param">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[19280:19614]</ns1:source>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="http://www.w3.org/ns/mls#HyperParameter"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">CoastSat Transect Intersection Alongshore Averaging Window (25 m)</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Default 25 m alongshore averaging radius around each shore-normal transect used to minimise wave runup (swash) effects during transect intersection.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">CoastSat Transect Intersection Alongshore Averaging Window (25 m)</ns3:prefLabel>
+    <ns4:hasValue xmlns:ns4="http://www.w3.org/ns/mls#" rdf:datatype="http://www.w3.org/2001/XMLSchema#double">25.0</ns4:hasValue>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">To minimise the effect of localised water levels due to wave runup on the
+beach face (i.e., swash), the intersection between the instantaneous
+shoreline and the shore-normal transects is calculated as the alongshore
+average of the shoreline points located within 25 m (default value which
+can be modified by the user) of the transect.</ns5:value>
+    <ns6:hasParameterValue xmlns:ns6="https://ontoupagus.example.org/ontologies/coastal-sds#" rdf:datatype="http://www.w3.org/2001/XMLSchema#double">25.0</ns6:hasParameterValue>
+    <ns7:usesProcess xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_transect_intersection_step"></ns7:usesProcess>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#coastsat_cloud_cover_threshold_param">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[9974:10498]</ns1:source>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="http://www.w3.org/ns/mls#HyperParameter"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">CoastSat ROI Cloud-Cover Percentage Threshold Parameter</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">User-defined maximum ROI cloud-cover percentage threshold parameter used during CoastSat QA-band cloud masking.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">CoastSat ROI Cloud-Cover Percentage Threshold Parameter</ns3:prefLabel>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">Prior to extracting the shoreline, the TOA images are pre-processed
+as follows:
+Cloud masking: each image is supplemented by a Quality Assessment band, pre-computed by the data provider (USGS for Landsat or ESA
+for Sentinel-2), which contains a per-pixel cloud mask. With this information, the percentage of cloud cover is calculated based on the number
+of cloudy pixels inside the region of interest and a user-defined cloud
+cover threshold is used to discard all the images that exceed a certain
+percentage of cloud cover.</ns5:value>
+    <ns7:usesProcess xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_cloud_masking_step"></ns7:usesProcess>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#coastsat_landsat_downsampling_15m_param">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[10499:11022]</ns1:source>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="http://www.w3.org/ns/mls#HyperParameter"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">CoastSat Landsat Pansharpened Spatial Resolution Parameter (15 m)</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Target 15 m spatial resolution parameter achieved when pansharpening and down-sampling 30 m Landsat bands in CoastSat preprocessing.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">CoastSat Landsat Pansharpened Spatial Resolution Parameter (15 m)</ns3:prefLabel>
+    <ns4:hasValue xmlns:ns4="http://www.w3.org/ns/mls#" rdf:datatype="http://www.w3.org/2001/XMLSchema#double">15.0</ns4:hasValue>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">Panchromatic image sharpening and down-sampling: in this
+next pre-processing step the spatial resolution of the satellite image is
+enhanced to achieve an optimal shoreline detection. For Landsat 7
+(ETMþ) and Landsat 8 (OLI) images, the higher resolution panchromatic
+band (see Table 1) is used to increase the resolution of the bands, whose
+portion of the electromagnetic spectrum is covered by the panchromatic
+band, from 30 to 15 m by applying a data fusion method based on
+principal component analysis (Tu et al., 2001).</ns5:value>
+    <ns6:hasParameterValue xmlns:ns6="https://ontoupagus.example.org/ontologies/coastal-sds#" rdf:datatype="http://www.w3.org/2001/XMLSchema#double">15.0</ns6:hasParameterValue>
+    <ns7:usesProcess xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_pansharpening_downsampling_step"></ns7:usesProcess>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#coastsat_mlp_pixel_classifier">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[13115:13401]</ns1:source>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="https://ontoupagus.example.org/ontologies/coastal-sds#MultilayerPerceptron"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">CoastSat Scikit-Learn Multilayer Perceptron Classifier</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Supervised Multilayer Perceptron neural network classifying pixels into sand, water, white-water, and other land features.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">CoastSat Scikit-Learn Multilayer Perceptron Classifier</ns3:prefLabel>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">Image classification
+A Neural Network classifier (Civco, 1993), referred to as Multilayer
+Perceptron in scikit-learn, is used to label each pixel of the image with
+one of four classes: 'sand', 'water', 'white-water', 'other land features'
+(e.g., vegetation, buildings, rocky headlands).</ns5:value>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#coastsat_narrabeen_extraction_run">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[21629:21862]</ns1:source>
+    <ns8:wasTriggeredBy xmlns:ns8="http://sweetontology.net/relaProvenance/" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_pansharpening_downsampling_step"></ns8:wasTriggeredBy>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="https://ontoupagus.example.org/ontologies/coastal-sds#ShorelineDetection"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">Narrabeen-Collaroy Multi-Decadal CoastSat Shoreline Extraction Run (1987-2018)</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Execution of the CoastSat shoreline detection workflow extracting 502 satellite-derived shorelines at Narrabeen-Collaroy between 1987 and 2018.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Narrabeen-Collaroy Multi-Decadal CoastSat Shoreline Extraction Run (1987-2018)</ns3:prefLabel>
+    <ns4:hasOutput xmlns:ns4="http://www.w3.org/ns/mls#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_sds_timeseries"></ns4:hasOutput>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">All suitable and publicly available satellite images covering
+Narrabeen-Collaroy were retrieved and processed using CoastSat as
+described in Section 2. A total of 502 satellite-derived shorelines were
+extracted between 1987 and 2018.</ns5:value>
+    <ns7:evaluatedBy xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_rmse_7_2m"></ns7:evaluatedBy>
+    <ns7:groundsInRealm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_collaroy_beach"></ns7:groundsInRealm>
+    <ns7:groundsInRealm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_physical_shoreline"></ns7:groundsInRealm>
+    <ns7:producesOutput xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_extracted_shorelines_untyped"></ns7:producesOutput>
+    <ns7:usesAlgorithm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#coastsat_mlp_pixel_classifier"></ns7:usesAlgorithm>
+    <ns7:usesAlgorithm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#marching_squares_subpixel_spec"></ns7:usesAlgorithm>
+    <ns7:usesAlgorithm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#otsu_mndwi_thresholding_spec"></ns7:usesAlgorithm>
+    <ns7:usesExperiment xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_pf1_validation_step"></ns7:usesExperiment>
+    <ns7:usesImplementation xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#coastsat_toolkit_v1"></ns7:usesImplementation>
+    <ns7:usesInput xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_landsat_sentinel2_stack"></ns7:usesInput>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#coastsat_pca_pansharpening_spec">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[10499:11022]</ns1:source>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="https://w3id.org/aio/PrincipalComponentAnalysis"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">CoastSat Principal Component Analysis Pansharpening Method</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Principal Component Analysis data-fusion method used in CoastSat preprocessing to sharpen 30 m Landsat 7/8 bands to 15 m using the panchromatic band.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">CoastSat Principal Component Analysis Pansharpening Method</ns3:prefLabel>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">Panchromatic image sharpening and down-sampling: in this
+next pre-processing step the spatial resolution of the satellite image is
+enhanced to achieve an optimal shoreline detection. For Landsat 7
+(ETMþ) and Landsat 8 (OLI) images, the higher resolution panchromatic
+band (see Table 1) is used to increase the resolution of the bands, whose
+portion of the electromagnetic spectrum is covered by the panchromatic
+band, from 30 to 15 m by applying a data fusion method based on
+principal component analysis (Tu et al., 2001).</ns5:value>
+    <ns7:specifiesInput xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_landsat_sentinel2_stack"></ns7:specifiesInput>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#coastsat_toolkit_v1">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[907:1069]</ns1:source>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="https://ontoupagus.example.org/ontologies/coastal-sds#CoastsatPythonToolkit"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">CoastSat Open-Source Python Toolkit</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Google Earth Engine-enabled Python software toolkit for satellite-derived shoreline extraction.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">CoastSat Open-Source Python Toolkit</ns3:prefLabel>
+    <ns4:hasHyperParameter xmlns:ns4="http://www.w3.org/ns/mls#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#coastsat_alongshore_averaging_25m_param"></ns4:hasHyperParameter>
+    <ns4:hasHyperParameter xmlns:ns4="http://www.w3.org/ns/mls#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#coastsat_cloud_cover_threshold_param"></ns4:hasHyperParameter>
+    <ns4:hasHyperParameter xmlns:ns4="http://www.w3.org/ns/mls#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#coastsat_landsat_downsampling_15m_param"></ns4:hasHyperParameter>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">The toolkit exploits the capabilities of Google Earth Engine to efficiently retrieve Landsat and Sentinel-2
+images cropped to any user-defined region of interest.</ns5:value>
+    <ns7:specifiesInput xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_landsat_sentinel2_stack"></ns7:specifiesInput>
+    <ns7:specifiesOutput xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_sds_timeseries"></ns7:specifiesOutput>
+    <ns7:usesAlgorithm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#coastsat_mlp_pixel_classifier"></ns7:usesAlgorithm>
+    <ns7:usesAlgorithm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#coastsat_pca_pansharpening_spec"></ns7:usesAlgorithm>
+    <ns7:usesAlgorithm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#marching_squares_subpixel_spec"></ns7:usesAlgorithm>
+    <ns7:usesAlgorithm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#otsu_mndwi_thresholding_spec"></ns7:usesAlgorithm>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#marching_squares_subpixel_spec">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[18320:18528]</ns1:source>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="https://ontoupagus.example.org/ontologies/coastal-sds#MarchingSquaresAlgorithm"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">CoastSat Marching Squares Sub-Pixel Contouring Algorithm</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Marching Squares sub-pixel iso-valued contour extraction algorithm tracing the MNDWI sand/water threshold.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">CoastSat Marching Squares Sub-Pixel Contouring Algorithm</ns3:prefLabel>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">by applying the Marching Squares algorithm (Cipolletti et al., 2012;
+Lorensen and Cline, 1987). This iso-valued contour represents the
+shoreline (Fig. 2d, 2e and 2f) and matches with the sand/water
+interface.</ns5:value>
+    <ns7:specifiesInput xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_mndwi_raster"></ns7:specifiesInput>
+    <ns7:specifiesOutput xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_sds_timeseries"></ns7:specifiesOutput>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_90pct_error_11_2m">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[22372:22588]</ns1:source>
+    <ns9:hasError xmlns:ns9="http://sweetontology.net/relaMath/" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">11.2</ns9:hasError>
+    <rdf:type rdf:resource="http://sweetontology.net/prop/Error"></rdf:type>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">Narrabeen PF1 90th-Percentile Horizontal Error Bound (11.2 m, Normal Distribution)</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">90th-percentile horizontal error bound of 11.2 m for the Narrabeen PF1 satellite-derived shorelines under a fitted normal error distribution.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Narrabeen PF1 90th-Percentile Horizontal Error Bound (11.2 m, Normal Distribution)</ns3:prefLabel>
+    <ns4:hasValue xmlns:ns4="http://www.w3.org/ns/mls#" rdf:datatype="http://www.w3.org/2001/XMLSchema#double">11.2</ns4:hasValue>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">The satellite-derived shorelines match very well with the in-situ
+observations, with a coefficient of determination of 0.8, a RMSE of
+7.2 m, a slight seaward bias of 1.4 m and 90% of the errors falling within
+11.2 m.</ns5:value>
+    <ns6:hasUnitSymbol xmlns:ns6="https://ontoupagus.example.org/ontologies/coastal-sds#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">m</ns6:hasUnitSymbol>
+    <ns7:groundsInRealm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_physical_shoreline"></ns7:groundsInRealm>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_beach_face_slope">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[21519:21628]</ns1:source>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="https://ontoupagus.example.org/ontologies/coastal-sds#BeachFaceSlope"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">Narrabeen Characteristic Beach-Face Slope (0.1)</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Characteristic intertidal cross-shore beach-face slope of 0.1 at Narrabeen-Collaroy used for tidal translation.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Narrabeen Characteristic Beach-Face Slope (0.1)</ns3:prefLabel>
+    <ns4:hasValue xmlns:ns4="http://www.w3.org/ns/mls#" rdf:datatype="http://www.w3.org/2001/XMLSchema#double">0.1</ns4:hasValue>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">The tidal regime is microtidal (mean spring tide
+range 1.3 m) and the characteristic beach face slope is 0.1.</ns5:value>
+    <ns7:groundsInRealm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_collaroy_beach"></ns7:groundsInRealm>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_cloud_masking_step">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[9974:10498]</ns1:source>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="https://ontoupagus.example.org/ontologies/coastal-sds#CloudMasking"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">Narrabeen QA-Band Cloud Masking Step</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">CoastSat preprocessing step computing per-pixel QA-band cloud cover percentage within the Narrabeen ROI and discarding scenes above the cloud-cover threshold.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Narrabeen QA-Band Cloud Masking Step</ns3:prefLabel>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">Prior to extracting the shoreline, the TOA images are pre-processed
+as follows:
+Cloud masking: each image is supplemented by a Quality Assessment band, pre-computed by the data provider (USGS for Landsat or ESA
+for Sentinel-2), which contains a per-pixel cloud mask. With this information, the percentage of cloud cover is calculated based on the number
+of cloudy pixels inside the region of interest and a user-defined cloud
+cover threshold is used to discard all the images that exceed a certain
+percentage of cloud cover.</ns5:value>
+    <ns7:usesInput xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_landsat_sentinel2_stack"></ns7:usesInput>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_collaroy_beach">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[21228:21427]</ns1:source>
+    <rdf:type rdf:resource="http://sweetontology.net/realmLandCoastal/Shore"></rdf:type>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">Narrabeen-Collaroy Embayment &amp; Sandy Shore</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">The 3.6 km microtidal sandy coastal shore and embayment on the Northern Beaches of Sydney, southeast Australia.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Narrabeen-Collaroy Embayment &amp; Sandy Shore</ns3:prefLabel>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">Narrabeen-Collaroy is a world-renowned coastal monitoring site
+situated on the Northern Beaches of Sydney. The 3.6 km long embayment has been surveyed monthly since 1976 at five cross-shore transects</ns5:value>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_extracted_shorelines_untyped">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[21629:21862]</ns1:source>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">Narrabeen 502 Extracted 2D Shoreline Contours (1987-2018)</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Set of 502 extracted 2D satellite-derived shoreline contours asserted without an explicit domain class to verify OWL 2 DL realization.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Narrabeen 502 Extracted 2D Shoreline Contours (1987-2018)</ns3:prefLabel>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">All suitable and publicly available satellite images covering
+Narrabeen-Collaroy were retrieved and processed using CoastSat as
+described in Section 2. A total of 502 satellite-derived shorelines were
+extracted between 1987 and 2018.</ns5:value>
+    <ns5:wasGeneratedBy xmlns:ns5="http://www.w3.org/ns/prov#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#coastsat_narrabeen_extraction_run"></ns5:wasGeneratedBy>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_landsat5_tm_platform">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[7980:8279]</ns1:source>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="https://ontoupagus.example.org/ontologies/coastal-sds#EarthObservationSatellite"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">Landsat 5 (TM) Earth Observation Satellite over Narrabeen</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">USGS Landsat 5 Thematic Mapper optical Earth observation satellite providing 30 m TOA reflectance imagery (1984-2013) accessed via CoastSat.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Landsat 5 (TM) Earth Observation Satellite over Narrabeen</ns3:prefLabel>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">The Coastsat toolkit provides an interface to the GEE API to enable
+easy access to all the TOA (Top-of-Atmosphere) reflectance images from
+the Landsat 5 (TM), Landsat 7 (EMTþ) and Landsat 8 (OLI) Tier 1 collections as well as Sentinel-2 (MSI) Level-1C products, which also
+represent TOA reflectance.</ns5:value>
+    <ns7:groundsInRealm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_collaroy_beach"></ns7:groundsInRealm>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_landsat7_etm_platform">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[7980:8279]</ns1:source>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="https://ontoupagus.example.org/ontologies/coastal-sds#EarthObservationSatellite"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">Landsat 7 (ETM+) Earth Observation Satellite over Narrabeen</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">USGS Landsat 7 Enhanced Thematic Mapper Plus optical Earth observation satellite providing 30 m multispectral and 15 m panchromatic TOA imagery accessed via CoastSat.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Landsat 7 (ETM+) Earth Observation Satellite over Narrabeen</ns3:prefLabel>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">The Coastsat toolkit provides an interface to the GEE API to enable
+easy access to all the TOA (Top-of-Atmosphere) reflectance images from
+the Landsat 5 (TM), Landsat 7 (EMTþ) and Landsat 8 (OLI) Tier 1 collections as well as Sentinel-2 (MSI) Level-1C products, which also
+represent TOA reflectance.</ns5:value>
+    <ns7:groundsInRealm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_collaroy_beach"></ns7:groundsInRealm>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_landsat8_oli_platform">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[7980:8279]</ns1:source>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="https://ontoupagus.example.org/ontologies/coastal-sds#EarthObservationSatellite"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">Landsat 8 (OLI) Earth Observation Satellite over Narrabeen</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">USGS Landsat 8 Operational Land Imager optical Earth observation satellite providing 30 m multispectral and 15 m panchromatic TOA imagery accessed via CoastSat.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Landsat 8 (OLI) Earth Observation Satellite over Narrabeen</ns3:prefLabel>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">The Coastsat toolkit provides an interface to the GEE API to enable
+easy access to all the TOA (Top-of-Atmosphere) reflectance images from
+the Landsat 5 (TM), Landsat 7 (EMTþ) and Landsat 8 (OLI) Tier 1 collections as well as Sentinel-2 (MSI) Level-1C products, which also
+represent TOA reflectance.</ns5:value>
+    <ns7:groundsInRealm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_collaroy_beach"></ns7:groundsInRealm>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_landsat_sentinel2_stack">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[907:1069]</ns1:source>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="https://ontoupagus.example.org/ontologies/coastal-sds#OpticalSatelliteImage"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">Narrabeen Landsat &amp; Sentinel-2 Optical Image Stack</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Cropped multispectral Landsat and Sentinel-2 optical satellite imagery covering Narrabeen-Collaroy.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Narrabeen Landsat &amp; Sentinel-2 Optical Image Stack</ns3:prefLabel>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">The toolkit exploits the capabilities of Google Earth Engine to efficiently retrieve Landsat and Sentinel-2
+images cropped to any user-defined region of interest.</ns5:value>
+    <ns7:locatedInRealm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_collaroy_beach"></ns7:locatedInRealm>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_mndwi_raster">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[14721:14973]</ns1:source>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="https://ontoupagus.example.org/ontologies/coastal-sds#ModifiedNormalizedDifferenceWaterIndex"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">Narrabeen MNDWI Spectral Water Index Raster</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Modified Normalized Difference Water Index raster computed for sub-pixel sand-water boundary segmentation.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Narrabeen MNDWI Spectral Water Index Raster</ns3:prefLabel>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">Sub-pixel resolution border segmentation
+In this second step of shoreline detection, the boundary between
+sand and water is extracted using the Modified Normalized Difference
+Water Index (MNDWI) applied to each of the classified images (Section
+2.3.1).</ns5:value>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_pansharpening_downsampling_step">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[10499:11022]</ns1:source>
+    <ns8:wasTriggeredBy xmlns:ns8="http://sweetontology.net/relaProvenance/" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_cloud_masking_step"></ns8:wasTriggeredBy>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="https://w3id.org/aio/Preprocessing"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">Narrabeen Panchromatic Image Sharpening &amp; Bilinear Down-Sampling Step (30 m to 15 m)</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">CoastSat spatial-resolution enhancement preprocessing step applying PCA pansharpening and bilinear down-sampling (30 m to 15 m for Landsat; 20 m to 10 m SWIR1 for Sentinel-2).</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Narrabeen Panchromatic Image Sharpening &amp; Bilinear Down-Sampling Step (30 m to 15 m)</ns3:prefLabel>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">Panchromatic image sharpening and down-sampling: in this
+next pre-processing step the spatial resolution of the satellite image is
+enhanced to achieve an optimal shoreline detection. For Landsat 7
+(ETMþ) and Landsat 8 (OLI) images, the higher resolution panchromatic
+band (see Table 1) is used to increase the resolution of the bands, whose
+portion of the electromagnetic spectrum is covered by the panchromatic
+band, from 30 to 15 m by applying a data fusion method based on
+principal component analysis (Tu et al., 2001).</ns5:value>
+    <ns7:groundsInRealm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_collaroy_beach"></ns7:groundsInRealm>
+    <ns7:usesAlgorithm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#coastsat_pca_pansharpening_spec"></ns7:usesAlgorithm>
+    <ns7:usesImplementation xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#coastsat_toolkit_v1"></ns7:usesImplementation>
+    <ns7:usesInput xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_landsat_sentinel2_stack"></ns7:usesInput>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_pf1_transect">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[21078:21227]</ns1:source>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="https://ontoupagus.example.org/ontologies/coastal-sds#ShoreNormalTransect"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">Narrabeen Profile 1 (PF1) Shore-Normal Survey Transect</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Shore-normal cross-shore survey transect PF1 toward the northern end of the Narrabeen-Collaroy embayment.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Narrabeen Profile 1 (PF1) Shore-Normal Survey Transect</ns3:prefLabel>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">survey transect located toward the north end of
+the Narrabeen-Collaroy embayment in southeast Australia and labelled
+as 'Profile 1' (PF1) in Fig. 2a.</ns5:value>
+    <ns7:groundsInRealm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_collaroy_beach"></ns7:groundsInRealm>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_pf1_validation_step">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[32768:33000]</ns1:source>
+    <ns8:wasTriggeredBy xmlns:ns8="http://sweetontology.net/relaProvenance/" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_tidal_correction_step"></ns8:wasTriggeredBy>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="https://ontoupagus.example.org/ontologies/coastal-sds#TimeSeriesValidation"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">Narrabeen PF1 In-Situ Beach Survey Time-Series Validation (Fitted Normal Error Distribution)</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Validation of the tidally-corrected CoastSat PF1 shoreline time series against monthly Narrabeen in-situ beach profile surveys, exhibiting a fitted normal horizontal error distribution.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Narrabeen PF1 In-Situ Beach Survey Time-Series Validation (Fitted Normal Error Distribution)</ns3:prefLabel>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">Fig. 4. a) Tidally-corrected time-series of shoreline position extracted by CoastSat along transect PF1 at Narrabeen-Collaroy, Australia. b) Histogram of the horizontal errors, the dashed line indicates a fitted normal distribution.</ns5:value>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_physical_shoreline">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[18416:18528]</ns1:source>
+    <rdf:type rdf:resource="http://sweetontology.net/realmLandCoastal/Shoreline"></rdf:type>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">Narrabeen-Collaroy Physical Sand-Water Shoreline</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">The physical coastal geomorphic boundary at the instantaneous sand-water interface along Narrabeen-Collaroy.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Narrabeen-Collaroy Physical Sand-Water Shoreline</ns3:prefLabel>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">This iso-valued contour represents the
+shoreline (Fig. 2d, 2e and 2f) and matches with the sand/water
+interface.</ns5:value>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_r2_0_8">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[22372:22588]</ns1:source>
+    <rdf:type rdf:resource="http://sweetontology.net/prop/Measure"></rdf:type>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">Narrabeen PF1 Coefficient of Determination (R2 = 0.8)</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Coefficient of determination of 0.8 between CoastSat satellite-derived shorelines and Narrabeen PF1 in-situ observations.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Narrabeen PF1 Coefficient of Determination (R2 = 0.8)</ns3:prefLabel>
+    <ns4:hasValue xmlns:ns4="http://www.w3.org/ns/mls#" rdf:datatype="http://www.w3.org/2001/XMLSchema#double">0.8</ns4:hasValue>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">The satellite-derived shorelines match very well with the in-situ
+observations, with a coefficient of determination of 0.8, a RMSE of
+7.2 m, a slight seaward bias of 1.4 m and 90% of the errors falling within
+11.2 m.</ns5:value>
+    <ns6:hasMetricValue xmlns:ns6="https://ontoupagus.example.org/ontologies/coastal-sds#" rdf:datatype="http://www.w3.org/2001/XMLSchema#double">0.8</ns6:hasMetricValue>
+    <ns7:groundsInRealm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_physical_shoreline"></ns7:groundsInRealm>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_rmse_7_2m">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[22372:22588]</ns1:source>
+    <ns9:hasError xmlns:ns9="http://sweetontology.net/relaMath/" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">7.2</ns9:hasError>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="https://ontoupagus.example.org/ontologies/coastal-sds#RootMeanSquareError"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">Narrabeen PF1 Cross-Shore RMSE (7.2 m)</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Root mean square error of 7.2 m achieved against multi-decadal Narrabeen PF1 in-situ beach survey observations (with fitted normal horizontal error distribution).</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Narrabeen PF1 Cross-Shore RMSE (7.2 m)</ns3:prefLabel>
+    <ns4:hasValue xmlns:ns4="http://www.w3.org/ns/mls#" rdf:datatype="http://www.w3.org/2001/XMLSchema#double">7.2</ns4:hasValue>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">The satellite-derived shorelines match very well with the in-situ
+observations, with a coefficient of determination of 0.8, a RMSE of
+7.2 m, a slight seaward bias of 1.4 m and 90% of the errors falling within
+11.2 m.</ns5:value>
+    <ns6:hasUncertaintyValue xmlns:ns6="https://ontoupagus.example.org/ontologies/coastal-sds#" rdf:datatype="http://www.w3.org/2001/XMLSchema#double">7.2</ns6:hasUncertaintyValue>
+    <ns6:hasUnitSymbol xmlns:ns6="https://ontoupagus.example.org/ontologies/coastal-sds#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">m</ns6:hasUnitSymbol>
+    <ns7:groundsInRealm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_physical_shoreline"></ns7:groundsInRealm>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_sds_timeseries">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[21863:22035]</ns1:source>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="https://ontoupagus.example.org/ontologies/coastal-sds#ShorelineOutputArtifact"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">Narrabeen PF1 Cross-Shore Shoreline Position Time-Series</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Tidally-corrected satellite-derived cross-shore shoreline position time series along PF1 at Narrabeen-Collaroy with fitted normal horizontal error distribution.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Narrabeen PF1 Cross-Shore Shoreline Position Time-Series</ns3:prefLabel>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">A time-series of shoreline cross-shore
+position was obtained by computing the intersection between the
+extracted shorelines and the shore-normal transect PF1 (see Fig. 2d).</ns5:value>
+    <ns5:wasGeneratedBy xmlns:ns5="http://www.w3.org/ns/prov#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_tidal_correction_step"></ns5:wasGeneratedBy>
+    <ns6:translatedFrom xmlns:ns6="https://ontoupagus.example.org/ontologies/coastal-sds#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_uncorrected_waterlines"></ns6:translatedFrom>
+    <ns7:evaluatedBy xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_90pct_error_11_2m"></ns7:evaluatedBy>
+    <ns7:evaluatedBy xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_r2_0_8"></ns7:evaluatedBy>
+    <ns7:evaluatedBy xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_rmse_7_2m"></ns7:evaluatedBy>
+    <ns7:evaluatedBy xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_seaward_bias_1_4m"></ns7:evaluatedBy>
+    <ns7:hasUncertaintySource xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_90pct_error_11_2m"></ns7:hasUncertaintySource>
+    <ns7:hasUncertaintySource xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_rmse_7_2m"></ns7:hasUncertaintySource>
+    <ns7:hasUncertaintySource xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_seaward_bias_1_4m"></ns7:hasUncertaintySource>
+    <ns7:locatedInRealm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_collaroy_beach"></ns7:locatedInRealm>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_seaward_bias_1_4m">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[22372:22588]</ns1:source>
+    <ns9:hasError xmlns:ns9="http://sweetontology.net/relaMath/" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.4</ns9:hasError>
+    <rdf:type rdf:resource="http://sweetontology.net/prop/Error"></rdf:type>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">Narrabeen PF1 Tidally-Corrected Seaward Bias (1.4 m)</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Residual seaward horizontal mean bias of 1.4 m on the tidally-corrected Narrabeen PF1 shoreline time series (reduced from 7.2 m prior to tidal correction).</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Narrabeen PF1 Tidally-Corrected Seaward Bias (1.4 m)</ns3:prefLabel>
+    <ns4:hasValue xmlns:ns4="http://www.w3.org/ns/mls#" rdf:datatype="http://www.w3.org/2001/XMLSchema#double">1.4</ns4:hasValue>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">The satellite-derived shorelines match very well with the in-situ
+observations, with a coefficient of determination of 0.8, a RMSE of
+7.2 m, a slight seaward bias of 1.4 m and 90% of the errors falling within
+11.2 m.</ns5:value>
+    <ns6:hasUnitSymbol xmlns:ns6="https://ontoupagus.example.org/ontologies/coastal-sds#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">m</ns6:hasUnitSymbol>
+    <ns7:groundsInRealm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_physical_shoreline"></ns7:groundsInRealm>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_sentinel2_msi_platform">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[17264:17390]</ns1:source>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="https://ontoupagus.example.org/ontologies/coastal-sds#Sentinel2Satellite"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">Sentinel-2 (MSI) Earth Observation Satellite over Narrabeen</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Copernicus Sentinel-2 MultiSpectral Instrument optical satellite platform observing the Narrabeen-Collaroy region of interest.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Sentinel-2 (MSI) Earth Observation Satellite over Narrabeen</ns3:prefLabel>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">Fig. 2. a) Example region of interest within RGB image located at Narrabeen-Collaroy in southeast Australia, Sentinel-2 (MSI).</ns5:value>
+    <ns7:groundsInRealm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_collaroy_beach"></ns7:groundsInRealm>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_tidal_aliasing_bias">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[26610:26954]</ns1:source>
+    <ns9:hasError xmlns:ns9="http://sweetontology.net/relaMath/" rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">7.2</ns9:hasError>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="https://ontoupagus.example.org/ontologies/coastal-sds#TidalAliasing"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">Narrabeen Sun-Synchronous Tidal Aliasing Mean Error (7.2 m Uncorrected)</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Tidal aliasing bias of 7.2 m mean error observed in the non-tidally corrected shoreline time series along PF1 due to sun-synchronous satellite sampling of tidal cycles.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Narrabeen Sun-Synchronous Tidal Aliasing Mean Error (7.2 m Uncorrected)</ns3:prefLabel>
+    <ns4:hasValue xmlns:ns4="http://www.w3.org/ns/mls#" rdf:datatype="http://www.w3.org/2001/XMLSchema#double">7.2</ns4:hasValue>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">Thus, the time-series of shoreline
+change along shore-normal transects extracted with CoastSat may
+contain a tidal bias that the user should be aware of. For instance, the
+non-tidally corrected time-series along PF1 at Narrabeen result in a
+7.2 m mean error, compared to a 1.4 m mean error for the
+tidally-corrected time-series shown in Fig. 4.</ns5:value>
+    <ns6:hasUnitSymbol xmlns:ns6="https://ontoupagus.example.org/ontologies/coastal-sds#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">m</ns6:hasUnitSymbol>
+    <ns7:groundsInRealm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_collaroy_beach"></ns7:groundsInRealm>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_tidal_correction_step">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[22036:22223]</ns1:source>
+    <ns8:wasTriggeredBy xmlns:ns8="http://sweetontology.net/relaProvenance/" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_transect_intersection_step"></ns8:wasTriggeredBy>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="https://ontoupagus.example.org/ontologies/coastal-sds#TidalCorrection"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">Narrabeen Tidal Elevation Translation to MHWS (zref = 0.7 m AHD)</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Post-processing tidal correction translating cross-shore shoreline positions to 0.7 m Australian Height Datum using the 0.1 beach-face slope.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Narrabeen Tidal Elevation Translation to MHWS (zref = 0.7 m AHD)</ns3:prefLabel>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">Post-processing of the shoreline data was undertaken to translate all
+data to zref ¼ 0.7 m relative to the Australian Height Datum (corresponding to Mean High Water Springs at Narrabeen).</ns5:value>
+    <ns7:groundsInRealm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_collaroy_beach"></ns7:groundsInRealm>
+    <ns7:hasParameter xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_beach_face_slope"></ns7:hasParameter>
+    <ns7:hasSpatialContext xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_pf1_transect"></ns7:hasSpatialContext>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_transect_intersection_step">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[21863:22035]</ns1:source>
+    <ns8:wasTriggeredBy xmlns:ns8="http://sweetontology.net/relaProvenance/" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#coastsat_narrabeen_extraction_run"></ns8:wasTriggeredBy>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="https://ontoupagus.example.org/ontologies/coastal-sds#TransectIntersection"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">Narrabeen PF1 Shore-Normal Transect Intersection Step (25 m Alongshore Averaging)</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Post-processing step intersecting the 502 extracted 2D shoreline contours with shore-normal transect PF1 using a 25 m alongshore averaging window.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Narrabeen PF1 Shore-Normal Transect Intersection Step (25 m Alongshore Averaging)</ns3:prefLabel>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">A time-series of shoreline cross-shore
+position was obtained by computing the intersection between the
+extracted shorelines and the shore-normal transect PF1 (see Fig. 2d).</ns5:value>
+    <ns6:alongTransect xmlns:ns6="https://ontoupagus.example.org/ontologies/coastal-sds#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_pf1_transect"></ns6:alongTransect>
+    <ns7:groundsInRealm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_collaroy_beach"></ns7:groundsInRealm>
+    <ns7:hasSpatialContext xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_pf1_transect"></ns7:hasSpatialContext>
+    <ns7:producesOutput xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_uncorrected_waterlines"></ns7:producesOutput>
+    <ns7:usesImplementation xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#coastsat_toolkit_v1"></ns7:usesImplementation>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_uncorrected_waterlines">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[26610:26954]</ns1:source>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="https://ontoupagus.example.org/ontologies/coastal-sds#SatelliteDerivedWaterline"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">Narrabeen PF1 Non-Tidally Corrected Instantaneous Waterline Time-Series</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Non-tidally corrected cross-shore instantaneous waterline positions along PF1 exhibiting a 7.2 m mean tidal-aliasing error prior to tidal elevation translation.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Narrabeen PF1 Non-Tidally Corrected Instantaneous Waterline Time-Series</ns3:prefLabel>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">Thus, the time-series of shoreline
+change along shore-normal transects extracted with CoastSat may
+contain a tidal bias that the user should be aware of. For instance, the
+non-tidally corrected time-series along PF1 at Narrabeen result in a
+7.2 m mean error, compared to a 1.4 m mean error for the
+tidally-corrected time-series shown in Fig. 4.</ns5:value>
+    <ns5:wasGeneratedBy xmlns:ns5="http://www.w3.org/ns/prov#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_transect_intersection_step"></ns5:wasGeneratedBy>
+    <ns6:impactedBy xmlns:ns6="https://ontoupagus.example.org/ontologies/coastal-sds#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_tidal_aliasing_bias"></ns6:impactedBy>
+    <ns7:hasUncertaintySource xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_tidal_aliasing_bias"></ns7:hasUncertaintySource>
+    <ns7:locatedInRealm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_collaroy_beach"></ns7:locatedInRealm>
+    <ns7:observesPhenomena xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_wave_runup_swash"></ns7:observesPhenomena>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_wave_runup_swash">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[19280:19614]</ns1:source>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="https://ontoupagus.example.org/ontologies/coastal-sds#WaveRunup"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">Narrabeen Beach-Face Wave Runup (Swash) Water-Level Fluctuation</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Localised instantaneous water-level fluctuation due to wave runup (swash) on the Narrabeen beach face mitigated via 25 m alongshore averaging during transect intersection.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Narrabeen Beach-Face Wave Runup (Swash) Water-Level Fluctuation</ns3:prefLabel>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">To minimise the effect of localised water levels due to wave runup on the
+beach face (i.e., swash), the intersection between the instantaneous
+shoreline and the shore-normal transects is calculated as the alongshore
+average of the shoreline points located within 25 m (default value which
+can be modified by the user) of the transect.</ns5:value>
+    <ns7:groundsInRealm xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_collaroy_beach"></ns7:groundsInRealm>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen#otsu_mndwi_thresholding_spec">
+    <ns1:source xmlns:ns1="http://purl.org/dc/terms/" xml:lang="en">vos-2019[16208:16512]</ns1:source>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"></rdf:type>
+    <rdf:type rdf:resource="https://ontoupagus.example.org/ontologies/coastal-sds#OtsuThresholdingAlgorithm"></rdf:type>
+    <ns2:label xmlns:ns2="http://www.w3.org/2000/01/rdf-schema#" xml:lang="en">CoastSat Otsu MNDWI Thresholding Algorithm</ns2:label>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Otsu inter-class variance maximization algorithm computing the sand/water MNDWI threshold while excluding white-water and land pixels.</ns3:definition>
+    <ns3:prefLabel xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">CoastSat Otsu MNDWI Thresholding Algorithm</ns3:prefLabel>
+    <ns5:value xmlns:ns5="http://www.w3.org/ns/prov#" xml:lang="en">Accordingly, the 'sand'/'water' threshold is computed applying Otsu's
+thresholding algorithm (Otsu, 1979) to find the MNDWI value that
+maximises inter-class variance between the 'sand' and 'water' distributions, excluding upfront the pixels belonging to the 'white-water' and
+'other land features' class.</ns5:value>
+    <ns7:specifiesInput xmlns:ns7="https://ontoupagus.example.org/ontologies/coastal-sds/bridge#" rdf:resource="https://ontoupagus.example.org/ontologies/abox/narrabeen#narrabeen_mndwi_raster"></ns7:specifiesInput>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://ontoupagus.example.org/ontologies/abox/narrabeen-coastsat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"></rdf:type>
+    <ns10:imports xmlns:ns10="http://www.w3.org/2002/07/owl#" rdf:resource="https://ontoupagus.example.org/ontologies/coastal-sds/merged"></ns10:imports>
+    <ns10:versionInfo xmlns:ns10="http://www.w3.org/2002/07/owl#" xml:lang="en">2.2.0</ns10:versionInfo>
+    <ns3:definition xmlns:ns3="http://www.w3.org/2004/02/skos/core#" xml:lang="en">Quote-grounded case-study ABox graph for narrabeen-coastsat-benchmark.</ns3:definition>
+  </rdf:Description>
+  </rdf:RDF>
